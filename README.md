@@ -14,6 +14,8 @@
         <img src="https://img.shields.io/github/watchers/eymenefealtun/all-words-in-all-languages?style=plastic" alt="Watchers" /></a>
         <a href="https://github.com/eymenefealtun/all-words-in-all-languages/forks">
         <img src="https://img.shields.io/github/forks/eymenefealtun/all-words-in-all-languages?style=plastic" alt="Forks" /></a>
+        <a href="https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/LICENSE">
+        <img src="https://img.shields.io/github/license/eymenefealtun/all-words-in-all-languages?style=plastic" alt="License" /></a>
 </p>
 
 This repository contains all the words from every language that exists in the universe. Each word is separated by commas, allowing effortless integration into your project as a string array using basic comma-based splitting. If you're seeking an example of how to use it within a project, the [Typing Speed application](https://github.com/eymenefealtun/TarotTyping) utilizes these resources. Also for [C#](https://www.nuget.org/packages/LexiExtract) and [Python](https://pypi.org/project/WordsPy/) these are libraries that you can use.
@@ -147,49 +149,15 @@ This repository contains all the words from every language that exists in the un
 * Check [how to contribute](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/how_to_use/how_to_contribute_for_how_to_use.md)
 
 ## Sources
-* https://github.com/words/an-array-of-spanish-words
-* https://github.com/lorenbrichter/Words
-* https://github.com/shahind/Persian-Words-Database
-* https://www.kaggle.com/datasets/slyce20/aze-words-corpus
-* https://psychology.nottingham.ac.uk/greeklex/greeklex1.html
-* https://github.com/dwyl/english-words/blob/master/words.txt
-* https://github.com/akalongman/geo-words
-* https://github.com/lwinmoe/segment
-* https://github.com/turanjanin/spisak-srpskih-reci
-* https://github.com/martinlindhe/wordlist_swedish
-* https://github.com/hugovk/everyfinnishword
-* https://www.kaggle.com/datasets/vladimirkon/hebrew-words
-* https://github.com/ManiacDC/TypingAid
-* https://github.com/creativecouple/all-the-german-words
-* https://gist.github.com/MarvinJWendt/2f4f4154b8ae218600eb091a5706b5f4
-* https://github.com/enz/german-wordlist/blob/master/words
-* https://gist.github.com/sinanatra/23cc714cb98b2568d664eb6b4b46f6d6
-* https://github.com/napolux/paroleitaliane
-* https://github.com/duyet/vietnamese-wordlist
-* https://natura.di.uminho.pt/download/sources/Dictionaries/wordlists/
-* https://github.com/hexapode/an-array-of-portuguese-words
-* https://github.com/Shreeshrii/hindi-hunspell
-* https://github.com/svetlitskiy/wordlist-russian
-* https://github.com/hingston/russian
-* https://github.com/MinhasKamal/BengaliDictionary
-* https://github.com/hingston/japanese
-* https://github.com/urduhack/urdu-words
-* https://github.com/agulagul/Indonesia-words
-* https://github.com/kkrypt0nn/wordlists
-* https://github.com/AustinZuniga/Filipino-wordlist
-* https://github.com/sigo/polish-dictionary
-* https://github.com/acidsound/korean_wordlist
-* https://github.com/wildeyedskies/vortaro
-* https://github.com/Blkzer0/Wordlists
-* https://github.com/andrazjelenc/Slovenian-wordlist
-* https://github.com/danielhusar/slovak-wordlist
-* https://github.com/optional-is/New-Icelandic-words
-* https://github.com/giekaton/lithuanian-words-txt
-* https://github.com/frekwencja/most-common-words-multilingual
-* https://github.com/LUMII-AILab/Tezaurs
-* https://github.com/longman694/thai-words
-* https://github.com/Ondkloss/norwegian-wordlist
-* https://en.wiktionary.org/wiki/Appendix:Galician_Swadesh_list
-* https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/et.txt
-* https://github.com/fraabye/Danish-wordlists
-* https://github.com/eymenefealtun/all-words-in-all-languages/pull/8 (Kabyle)
+The source and license of every word list are listed in [NOTICE.md](NOTICE.md).
+
+## Citation
+If you use these word lists in a project or a paper, please credit this repository. On GitHub, **Cite this repository** in the sidebar gives a ready-made citation (APA or BibTeX) from [CITATION.cff](CITATION.cff).
+
+## License
+- **Word lists:** each list keeps the license of its source, see [NOTICE.md](NOTICE.md). The compilation and the changes made in this repository are licensed under [CC BY 4.0](LICENSE).
+- **Code** in `scripts/` and `.github/`: [MIT License](scripts/LICENSE).
+
+When you use the lists, credit them like this:
+
+> Word lists from [all-words-in-all-languages](https://github.com/eymenefealtun/all-words-in-all-languages) by Eymen Efe Altun, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
