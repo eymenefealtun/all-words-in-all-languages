@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these word lists, please cite them as below."
+type: dataset
+title: "all-words-in-all-languages"
+abstract: "Word lists for more than 100 languages, one comma-separated file per language."
+authors:
+  - given-names: "Eymen Efe"
+    family-names: "Altun"
+repository-code: "https://github.com/eymenefealtun/all-words-in-all-languages"
+url: "https://github.com/eymenefealtun/all-words-in-all-languages"
+license: CC-BY-4.0
+keywords:
+  - word list
+  - dictionary
+  - multilingual
+  - dataset
+  - natural language processing
