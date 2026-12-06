@@ -1,0 +1,38 @@
+name: New language or source
+description: Suggest a language to add, or a source with more words for an existing language.
+labels: ["enhancement"]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      description: The language's name in English and in the language itself.
+      placeholder: Kabyle (Taqbaylit)
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link to the word list or dictionary the words would come from.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License of the source
+      description: For example CC0, MIT, CC BY-SA 4.0 or GPL-3.0. Sources without a license cannot be used.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Anything else that helps, such as the number of words or how the list was made.
+  - type: checkboxes
+    id: pull-request
+    attributes:
+      label: Contribution
+      options:
+        - label: I would like to open the pull request myself (see CONTRIBUTING.md).

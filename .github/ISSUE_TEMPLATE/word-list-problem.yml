@@ -1,0 +1,30 @@
+name: Problem in a word list
+description: Report wrong, missing or broken words in a list.
+labels: ["bug"]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: Turkish
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options:
+        - Words that are not in this language
+        - Misspelled or broken words
+        - Missing words
+        - Format problem (line breaks, empty entries, duplicates)
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples
+      description: A few of the words in question, and what they should be if you know.
+    validations:
+      required: true
