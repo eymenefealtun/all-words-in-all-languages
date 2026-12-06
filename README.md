@@ -69,7 +69,7 @@ This repository contains all the words from every language that exists in the un
 | Italian | italiano | 661,563 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Italian/Italian.txt) |
 | Japanese | 日本語 | 44,492 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Japanese/Japanese.txt) |
 | Javanese | Basa Jawa | 3,205 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Javanese/Javanese.txt) |
-| Kabyle | Taqbaylit | 25,000 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kabyle/Kabyle.txt) |
+| Kabyle | Taqbaylit | 24,293 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kabyle/Kabyle.txt) |
 | Kannada | ಕನ್ನಡ | 3,493 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kannada/Kannada.txt) |
 | Kazakh | Қазақ тілі | 2,968 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kazakh/Kazakh.txt) |
 | Khmer | ភាសាខ្មែរ | 3,288 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Khmer/Khmer.txt) |
