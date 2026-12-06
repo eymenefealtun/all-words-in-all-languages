@@ -1,4 +1,4 @@
-"""Check word lists against the rules in how_to_use/how_to_contribute_for_how_to_use.md.
+"""Check word lists against the rules in CONTRIBUTING.md.
 
 Errors break a rule that holds for every language, and make the check fail.
 Warnings point at entries that are often noise (numbers, symbols, phrases,
@@ -198,6 +198,17 @@ def check_structure(names):
         if folder.is_dir() and not folder.name.startswith(".") \
                 and folder.name not in NON_LANGUAGE_DIRS and folder.name not in names:
             problems.append(f"the folder {folder.name}/ is not listed in languages.json")
+    for path in ROOT.glob("*.txt"):
+        problems.append(f"{path.name} is in the top folder; a word list belongs in "
+                        f"{path.stem}/{path.stem}.txt, in a folder named after the language")
+    for name in dict.fromkeys(names):
+        folder = ROOT / name
+        if folder.is_dir():
+            for path in folder.iterdir():
+                # Hidden files are system clutter such as .DS_Store, not part of a contribution.
+                if path.name != f"{name}.txt" and not path.name.startswith("."):
+                    problems.append(f"{name}/{path.name} should not be there; "
+                                    f"the {name}/ folder holds only {name}.txt")
     return problems
 
 
