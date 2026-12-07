@@ -38,6 +38,7 @@ To remove wrong entries (words from another language, names, broken text), expla
 
 - **One line:** all words on a **single line**, separated by commas, with no spaces after the commas. **No line breaks**, not even at the end of the file.
 - **No empty entries:** no `,,`, no comma at the start or end, and no entry made only of invisible characters (such as a zero-width joiner).
+- **No hidden characters:** no zero-width spaces, soft hyphens or byte order marks inside words. They cannot be seen, but they make a word differ from the same word without them.
 - **Case:** lowercase, unless the language requires capital letters.
 - **Encoding:** UTF-8 without BOM.
 - **Unique words:** no duplicates within a file.
@@ -53,7 +54,7 @@ python scripts/build_readme.py
 
 Put the name in quotes if it contains a space: `python scripts/validate.py "Haitian Creole"`.
 
-- `validate.py` reports **errors**, which must be fixed (line breaks, empty or invisible entries, duplicates, files in the wrong place), and **warnings**, which are worth a look but fine if your language really writes words that way (digits, symbols, spaces, another alphabet).
+- `validate.py` reports **errors**, which must be fixed (line breaks, empty or invisible entries, hidden characters inside words, duplicates, files in the wrong place), and **warnings**, which are worth a look but fine if your language really writes words that way (digits, symbols, spaces, another alphabet).
 - `build_readme.py` updates the **Available Languages** table in `README.md`: it sorts the languages, counts the words and updates the language count. Do not edit the table by hand.
 
 The same checks run automatically on every pull request.
