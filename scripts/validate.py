@@ -32,6 +32,11 @@ CONTROL_CHARS = re.compile(r"[\x00-\x09\x0b\x0c\x0e-\x1f\x7f-\x9f]")  # line bre
 # Characters that draw nothing on their own: format characters (zero-width joiner, soft hyphen)
 # and combining marks, which need a letter to sit on.
 INVISIBLE_CATEGORIES = ("Cf", "Mn", "Me")
+# Format characters that only steer line breaking, hyphenation or text direction, so they never belong in a word:
+# zero-width space, soft hyphen, word joiner, byte order mark, and direction marks, embeddings and isolates.
+# The zero-width joiner and non-joiner are not among them: they choose letter shapes (Sinhala ක්‍ර, Persian می‌روم).
+HIDDEN_CHARS = {"\u200b", "\u00ad", "\u2060", "\ufeff", "\u200e", "\u200f",
+                *map(chr, range(0x202a, 0x202f)), *map(chr, range(0x2066, 0x206a))}
 IN_GITHUB_ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"
 
 
@@ -113,6 +118,13 @@ def check_file(name):
     if blank:
         report.errors.append(f"{len(blank)} entries have no visible character, only zero-width or combining ones: "
                              + examples(blank, show=lambda entry: '"%s"' % " ".join(f"U+{ord(c):04X}" for c in entry)))
+
+    hidden = [entry for entry in entries_with(text, HIDDEN_CHARS & char_counts.keys()) if entry not in blank]
+    if hidden:
+        report.errors.append(f"{len(hidden)} entries contain a hidden character, such as a zero-width space, "
+                             f"soft hyphen or byte order mark, that makes them differ from the same word without it: "
+                             + examples(hidden, show=lambda entry: '"%s"' % "".join(
+                                 f"<U+{ord(c):04X}>" if c in HIDDEN_CHARS else c for c in shorten(entry))))
 
     empty = [i for i, entry in enumerate(entries) if not entry.strip()]
     if empty:
