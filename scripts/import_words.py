@@ -14,6 +14,8 @@ rules are not applied, so only the forms written in the .dic file are added.
 Keep the dictionary's .aff file next to the .dic file, with the same name: it
 says which entries are not words on their own (stems marked NEEDAFFIX or
 ONLYINCOMPOUND, misspellings marked FORBIDDENWORD), and those are left out.
+The .dic file is read in the encoding named on the SET line of the .aff file
+(older dictionaries use ISO8859-2 and the like), or as UTF-8.
 Sources ending in .jsonl are read as Wiktionary data extracted by Wiktextract,
 such as the per-language files on kaikki.org: each headword and its inflected
 forms (romanizations and other scripts left out). A form written with its
@@ -35,6 +37,7 @@ the source and its license in NOTICE.md.
 """
 
 import argparse
+import codecs
 import collections
 import functools
 import json
@@ -157,17 +160,33 @@ def wiktionary_words(lines, label_excludes=()):
     return [word for headword, forms in kept for word in [headword, *forms] if word not in dropped]
 
 
+def hunspell_encoding(aff_bytes):
+    """The Python name of the encoding on the SET line of an .aff file; UTF-8 when there is none."""
+    match = re.search(rb"^(?:\xef\xbb\xbf)?[ \t]*SET[ \t]+(\S+)", aff_bytes, re.MULTILINE)
+    name = match.group(1).decode("ascii", errors="replace").lower() if match else "utf-8"
+    name = name.removeprefix("microsoft-")  # microsoft-cp1251
+    if name in ("utf-8", "utf8"):
+        return "utf-8-sig"
+    try:
+        codecs.lookup(name)
+    except LookupError:
+        sys.exit(f"error: the .aff file names an encoding Python does not know: {name}")
+    return name
+
+
 def read_source(path, field_excludes=(), label_excludes=()):
     """The entries of a source, and the entries left out while reading it, by reason."""
-    text = path.read_bytes().decode("utf-8-sig")
     if path.suffix.lower() == ".dic":
         aff = path.with_suffix(".aff")
         if not aff.is_file():
             print(f"warning: {aff.name} not found next to {path.name}, so entries that the dictionary marks as "
                   "not words on their own cannot be left out", file=sys.stderr)
-        affix_flags = AffixFlags(aff.read_bytes().decode("utf-8", errors="replace")) if aff.is_file() else None
-        words, not_words = hunspell_words(text, field_excludes, affix_flags)
+        aff_bytes = aff.read_bytes() if aff.is_file() else b""
+        encoding = hunspell_encoding(aff_bytes)
+        affix_flags = AffixFlags(aff_bytes.decode(encoding, errors="replace")) if aff_bytes else None
+        words, not_words = hunspell_words(path.read_bytes().decode(encoding), field_excludes, affix_flags)
         return words, {"entries the .aff file marks as not words on their own": not_words} if not_words else {}
+    text = path.read_bytes().decode("utf-8-sig")
     lines = text.splitlines()
     if path.suffix.lower() == ".jsonl":
         return wiktionary_words(lines, label_excludes), {}
