@@ -30,7 +30,7 @@ This repository contains all the words from every language that exists in the un
 | Amharic | አማርኛ | 7,983 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Amharic/Amharic.txt) |
 | Arabic | اللغة العربية | 5,691,498 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Arabic/Arabic.txt) |
 | Armenian | Հայերէն | 761,168 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Armenian/Armenian.txt) |
-| Azerbaijani | Azərbaycan dili | 38,468 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Azerbaijani/Azerbaijani.txt) |
+| Azerbaijani | Azərbaycan dili | 680,043 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Azerbaijani/Azerbaijani.txt) |
 | Basque | Euskara | 215,031 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Basque/Basque.txt) |
 | Belarusian | Беларуская мова | 364,624 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Belarusian/Belarusian.txt) |
 | Bengali | বাংলা | 436,382 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Bengali/Bengali.txt) |
