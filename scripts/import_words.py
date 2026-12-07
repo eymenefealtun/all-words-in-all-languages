@@ -11,6 +11,9 @@ the scripts found in the list.
 Sources ending in .dic are read as Hunspell dictionaries: the word count on the
 first line, affix flags (/...) and morphological fields are dropped. Affix
 rules are not applied, so only the forms written in the .dic file are added.
+Keep the dictionary's .aff file next to the .dic file, with the same name: it
+says which entries are not words on their own (stems marked NEEDAFFIX or
+ONLYINCOMPOUND, misspellings marked FORBIDDENWORD), and those are left out.
 Sources ending in .jsonl are read as Wiktionary data extracted by Wiktextract,
 such as the per-language files on kaikki.org: each headword and its inflected
 forms (romanizations and other scripts left out). A form written with its
@@ -47,6 +50,8 @@ EXAMPLE_COUNT = 5
 # Hyphens and apostrophes may join the parts of a word (alfa-čestica, Ankara'da) but not start or end one.
 JOINERS = "-'’"
 HUNSPELL_FLAGS = re.compile(r"(?<!\\)/.*$")
+# .aff settings that mark entries which are not words on their own (PSEUDOROOT is the old name of NEEDAFFIX).
+NOT_A_WORD = ("NEEDAFFIX", "PSEUDOROOT", "FORBIDDENWORD", "ONLYINCOMPOUND")
 # Wiktextract forms that are not the word as written in the language: romanizations,
 # spellings with extra marks (canonical), and the names of inflection tables.
 WIKTIONARY_SKIP_TAGS = {"romanization", "transliteration", "canonical", "table-tags", "inflection-template", "class"}
@@ -54,19 +59,61 @@ WIKTIONARY_SKIP_POS = {"character", "symbol", "punct", "romanization"}
 script = functools.lru_cache(maxsize=None)(script_of)
 
 
-def hunspell_words(text, field_excludes=()):
+class AffixFlags:
+    """How a Hunspell .aff file writes flags, and which flags mark entries that are not words."""
+
+    def __init__(self, text):
+        self.flag_type = "char"
+        self.aliases = []  # AF lines: entries may give an alias number instead of their flags
+        self.not_a_word = set()
+        count_line_seen = False
+        for line in text.splitlines():
+            parts = line.split()
+            if len(parts) < 2 or parts[0].startswith("#"):
+                continue
+            key, value = parts[0], parts[1]
+            if key == "FLAG":
+                self.flag_type = value.lower()
+            elif key == "AF":
+                if count_line_seen:  # the first AF line gives the number of aliases
+                    self.aliases.append(self.split(value))
+                count_line_seen = True
+            elif key in NOT_A_WORD:
+                self.not_a_word.add(value)
+
+    def split(self, text):
+        if self.flag_type == "num":
+            return [flag for flag in text.split(",") if flag]
+        if self.flag_type == "long":
+            return [text[i:i + 2] for i in range(0, len(text), 2)]
+        return list(text)
+
+    def flags(self, text):
+        if self.aliases and text.isdigit():
+            index = int(text) - 1
+            return set(self.aliases[index]) if 0 <= index < len(self.aliases) else set()
+        return set(self.split(text))
+
+
+def hunspell_words(text, field_excludes=(), affix_flags=None):
+    """The words of a .dic file, and the entries that its .aff file marks as not words."""
     lines = text.splitlines()
     if lines and lines[0].strip().isdigit():
         lines = lines[1:]  # the approximate number of words
-    words = []
+    entries = []  # (word, not a word on its own)
     for line in lines:
         if not line.strip() or line.startswith("\t"):  # lines starting with a tab are comments
             continue
         field, *fields = line.split(None, 1)  # morphological fields (po:noun ...) follow the word after whitespace
         if any(pattern.search(fields[0] if fields else "") for pattern in field_excludes):
             continue
-        words.append(HUNSPELL_FLAGS.sub("", field).replace("\\/", "/"))
-    return words
+        flags = HUNSPELL_FLAGS.search(field)
+        marked = bool(affix_flags and flags and affix_flags.flags(flags.group()[1:]) & affix_flags.not_a_word)
+        entries.append((HUNSPELL_FLAGS.sub("", field).replace("\\/", "/"), marked))
+    words = [word for word, marked in entries if not marked]
+    # a stem can also be listed on its own as a word (Galician "tiver" is both)
+    plain = set(words)
+    return words, [word for word, marked in entries if marked and word not in plain]
 
 
 def every_sense(senses, test):
@@ -111,15 +158,22 @@ def wiktionary_words(lines, label_excludes=()):
 
 
 def read_source(path, field_excludes=(), label_excludes=()):
+    """The entries of a source, and the entries left out while reading it, by reason."""
     text = path.read_bytes().decode("utf-8-sig")
     if path.suffix.lower() == ".dic":
-        return hunspell_words(text, field_excludes)
+        aff = path.with_suffix(".aff")
+        if not aff.is_file():
+            print(f"warning: {aff.name} not found next to {path.name}, so entries that the dictionary marks as "
+                  "not words on their own cannot be left out", file=sys.stderr)
+        affix_flags = AffixFlags(aff.read_bytes().decode("utf-8", errors="replace")) if aff.is_file() else None
+        words, not_words = hunspell_words(text, field_excludes, affix_flags)
+        return words, {"entries the .aff file marks as not words on their own": not_words} if not_words else {}
     lines = text.splitlines()
     if path.suffix.lower() == ".jsonl":
-        return wiktionary_words(lines, label_excludes)
+        return wiktionary_words(lines, label_excludes), {}
     if len(lines) == 1:
-        return [entry.strip() for entry in lines[0].split(",")]
-    return [line.strip() for line in lines]
+        return [entry.strip() for entry in lines[0].split(",")], {}
+    return [line.strip() for line in lines], {}
 
 
 def main_scripts(words):
@@ -199,8 +253,9 @@ def main():
 
     added = []
     for source in args.sources:
-        entries = read_source(source, field_excludes, label_excludes)
-        skipped = {}
+        entries, skipped = read_source(source, field_excludes, label_excludes)
+        total = len(entries) + sum(len(words) for words in skipped.values())
+        added_before = len(added)
         for entry in entries:
             word = entry.strip()
             reason = problem(word, excludes, scripts)
@@ -215,8 +270,7 @@ def main():
                     added.append(word)
                     continue
             skipped.setdefault(reason, []).append(word)
-        new_count = len(entries) - sum(len(words) for words in skipped.values())
-        print(f"\n{source.name}: {len(entries):,} entries, {new_count:,} new words")
+        print(f"\n{source.name}: {total:,} entries, {len(added) - added_before:,} new words")
         for reason, words in skipped.items():
             print(f"  left out {len(words):,} {reason}: {examples(words)}")
 
