@@ -124,7 +124,7 @@ This repository contains all the words from every language that exists in the un
 | Tatar | татарча | 2,996 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Tatar/Tatar.txt) |
 | Telugu | తెలుగు | 3,436 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Telugu/Telugu.txt) |
 | Thai | ภาษาไทย | 71,181 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Thai/Thai.txt) |
-| Turkish | Türkçe | 60,450 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Turkish/Turkish.txt) |
+| Turkish | Türkçe | 393,065 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Turkish/Turkish.txt) |
 | Turkmen | Türkmen dili | 2,959 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Turkmen/Turkmen.txt) |
 | Ukranian | українська мова | 126,065 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Ukranian/Ukranian.txt) |
 | Urdu | اُردُو | 154,781 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Urdu/Urdu.txt) |

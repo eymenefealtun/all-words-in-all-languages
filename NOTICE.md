@@ -116,7 +116,7 @@ The sources below were taken from the commit that added each list and, where the
 | [Tatar](Tatar/Tatar.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/tt.txt) | Not stated |  |
 | [Telugu](Telugu/Telugu.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/te.txt) | Not stated |  |
 | [Thai](Thai/Thai.txt) | [longman694/thai-words](https://github.com/longman694/thai-words) | Not stated |  |
-| [Turkish](Turkish/Turkish.txt) | Unknown | Unknown | Source not recorded. |
+| [Turkish](Turkish/Turkish.txt) | [harunzafer/hunspell-tr](https://github.com/harunzafer/hunspell-tr) | MIT | Copyright (c) 2014 Harun Reşit Zafer. The first 60,450 words have no recorded source. |
 | [Turkmen](Turkmen/Turkmen.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/tk.txt) | Not stated |  |
 | [Ukranian](Ukranian/Ukranian.txt) | Hunspell dictionary `uk_UA`, as copied in [titoBouzout/Dictionaries](https://github.com/titoBouzout/Dictionaries) | MPL-1.1 | Source not recorded when added; 94% of the list matches this dictionary's word list. |
 | [Urdu](Urdu/Urdu.txt) | [urduhack/urdu-words](https://github.com/urduhack/urdu-words) | MIT |  |
