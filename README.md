@@ -130,7 +130,7 @@ This repository contains all the words from every language that exists in the un
 | Urdu | اُردُو | 154,781 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Urdu/Urdu.txt) |
 | Uyghur | ئۇيغۇرچە | 163,414 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Uyghur/Uyghur.txt) |
 | Uzbek | O'zbek tili | 148,839 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Uzbek/Uzbek.txt) |
-| Vietnamese | Tiếng Việt | 5,531 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Vietnamese/Vietnamese.txt) |
+| Vietnamese | Tiếng Việt | 7,483 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Vietnamese/Vietnamese.txt) |
 | Welsh | Cymraeg | 72,188 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Welsh/Welsh.txt) |
 | Xhosa | isiXhosa | 15,390 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Xhosa/Xhosa.txt) |
 | Yiddish | ייִדיש | 21,530 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Yiddish/Yiddish.txt) |
