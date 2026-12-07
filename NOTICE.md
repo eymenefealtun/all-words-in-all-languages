@@ -12,6 +12,8 @@ This repository is a compilation of word lists from many sources. This file reco
 
 The lists from frekwencja/most-common-words-multilingual were made by that project, which translated the 5,050 most frequent English words from [wordfrequency.info](https://www.wordfrequency.info) into each language with Google Translate.
 
+Words marked "Wiktionary" are headwords and inflected forms from the English [Wiktionary](https://en.wiktionary.org) by its contributors, taken from the [kaikki.org](https://kaikki.org) extracts made with [Wiktextract](https://github.com/tatuylonen/wiktextract) (Tatu Ylonen, LREC 2022). Wiktionary text is available under CC BY-SA 4.0 and the GFDL.
+
 The sources below were taken from the commit that added each list and, where the source is still online, checked against it on 2026-12-07.
 
 ## Sources by language
@@ -21,7 +23,7 @@ The sources below were taken from the commit that added each list and, where the
 | [Afrikaans](Afrikaans/Afrikaans.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/af.txt) | Not stated |  |
 | [Amharic](Amharic/Amharic.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/am.txt) | Not stated |  |
 | [Arabic](Arabic/Arabic.txt) | Unknown | Unknown | Source not recorded. |
-| [Armenian](Armenian/Armenian.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/hy.txt) | Not stated | Only 74% of the list matches this source. |
+| [Armenian](Armenian/Armenian.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/hy.txt), Hunspell dictionary by [araktransfer](https://sites.google.com/site/araktransfer/home/spell-checkers) via [wooorm/dictionaries](https://github.com/wooorm/dictionaries/tree/main/dictionaries/hy), [Wiktionary](https://kaikki.org/dictionary/Armenian/index.html) | Not stated (frekwencja); GPL-2.0 or LGPL-2.1 or MPL-1.1 (Hunspell); CC-BY-SA-4.0 (Wiktionary) | The first 863 words come from frekwencja; 74% of them match it. |
 | [Azerbaijani](Azerbaijani/Azerbaijani.txt) | [Kaggle: slyce20/aze-words-corpus](https://www.kaggle.com/datasets/slyce20/aze-words-corpus) | CC0-1.0 |  |
 | [Basque](Basque/Basque.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/eu.txt) | Not stated |  |
 | [Belarusian](Belarusian/Belarusian.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/be.txt) | Not stated |  |
@@ -44,7 +46,7 @@ The sources below were taken from the commit that added each list and, where the
 | [Finnish](Finnish/Finnish.txt) | [hugovk/everyfinnishword](https://github.com/hugovk/everyfinnishword) | LGPL-2.1 |  |
 | [French](French/French.txt) | [lorenbrichter/Words](https://github.com/lorenbrichter/Words) | CC0-1.0 | Identical to `Words/fr.txt`. |
 | [Frisian](Frisian/Frisian.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/fy.txt) | Not stated |  |
-| [Galician](Galician/Galician.txt) | [Wiktionary: Galician Swadesh list](https://en.wiktionary.org/wiki/Appendix:Galician_Swadesh_list) | CC-BY-SA-4.0 |  |
+| [Galician](Galician/Galician.txt) | [Wiktionary: Galician Swadesh list](https://en.wiktionary.org/wiki/Appendix:Galician_Swadesh_list), [meixome/hunspell-gl](https://github.com/meixome/hunspell-gl) via [wooorm/dictionaries](https://github.com/wooorm/dictionaries/tree/main/dictionaries/gl), [Wiktionary](https://kaikki.org/dictionary/Galician/index.html) | CC-BY-SA-4.0 (Wiktionary); GPL-3.0 (hunspell-gl) | The first 200 words come from the Swadesh list. Names, abbreviations and codes in the dictionary and reintegrationist spellings in Wiktionary were left out. |
 | [Georgian](Georgian/Georgian.txt) | [akalongman/geo-words](https://github.com/akalongman/geo-words) | MIT |  |
 | [German](German/German.txt) | [lorenbrichter/Words](https://github.com/lorenbrichter/Words), [creativecouple/all-the-german-words](https://github.com/creativecouple/all-the-german-words), [gist by MarvinJWendt](https://gist.github.com/MarvinJWendt/2f4f4154b8ae218600eb091a5706b5f4), [enz/german-wordlist](https://github.com/enz/german-wordlist) | CC0-1.0 (lorenbrichter, enz); not stated (creativecouple, gist) | Contains every word of `Words/de.txt` from lorenbrichter/Words. |
 | [Greek](Greek/Greek.txt) | [GreekLex](https://psychology.nottingham.ac.uk/greeklex/greeklex1.html), University of Nottingham | Not stated | Academic database; its authors ask to cite Ktori, van Heuven & Pitchford (2008), Behavior Research Methods 40, 773–783. |
@@ -54,7 +56,7 @@ The sources below were taken from the commit that added each list and, where the
 | [Hawaiian](Hawaiian/Hawaiian.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/haw.txt) | Not stated |  |
 | [Hebrew](Hebrew/Hebrew.txt) | [Kaggle: vladimirkon/hebrew-words](https://www.kaggle.com/datasets/vladimirkon/hebrew-words) | Unknown (as listed on Kaggle) |  |
 | [Hindi](Hindi/Hindi.txt) | [Shreeshrii/hindi-hunspell](https://github.com/Shreeshrii/hindi-hunspell) | Not stated |  |
-| [Hmong](Hmong/Hmong.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/hmn.txt) | Not stated |  |
+| [Hmong](Hmong/Hmong.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/hmn.txt), [Wiktionary](https://kaikki.org/dictionary/White%20Hmong/index.html) | Not stated (frekwencja); CC-BY-SA-4.0 (Wiktionary) | The first 882 words come from frekwencja. |
 | [Hungarian](Hungarian/Hungarian.txt) | [Blkzer0/Wordlists](https://github.com/Blkzer0/Wordlists) | Not stated |  |
 | [Icelandic](Icelandic/Icelandic.txt) | [optional-is/New-Icelandic-words](https://github.com/optional-is/New-Icelandic-words) | Not stated |  |
 | [Igbo](Igbo/Igbo.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/ig.txt) | Not stated |  |
@@ -69,7 +71,7 @@ The sources below were taken from the commit that added each list and, where the
 | [Khmer](Khmer/Khmer.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/km.txt) | Not stated |  |
 | [Kinyarwanda](Kinyarwanda/Kinyarwanda.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/rw.txt) | Not stated |  |
 | [Korean](Korean/Korean.txt) | [acidsound/korean_wordlist](https://github.com/acidsound/korean_wordlist) | Not stated |  |
-| [Kurdish](Kurdish/Kurdish.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/ku.txt) | Not stated | Only 93% of the list matches this source. |
+| [Kurdish](Kurdish/Kurdish.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/ku.txt), Hunspell dictionary by Reimar Heider ([LibreOffice/dictionaries](https://github.com/LibreOffice/dictionaries/tree/master/kmr_Latn)), [Wiktionary](https://kaikki.org/dictionary/Northern%20Kurdish/index.html) | Not stated (frekwencja); GPL-3.0 or LGPL-3.0 or MPL-1.1 (Hunspell); CC-BY-SA-4.0 (Wiktionary) | The first 826 words come from frekwencja; 93% of them match it. |
 | [Kyrgyz](Kyrgyz/Kyrgyz.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/ky.txt) | Not stated |  |
 | [Lao](Lao/Lao.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/lo.txt) | Not stated |  |
 | [Latin](Latin/Latin.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/la.txt) | Not stated |  |
@@ -78,7 +80,7 @@ The sources below were taken from the commit that added each list and, where the
 | [Luxembourgish](Luxembourgish/Luxembourgish.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/lb.txt) | Not stated |  |
 | [Macedonian](Macedonian/Macedonian.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/mk.txt) | Not stated |  |
 | [Malagasy](Malagasy/Malagasy.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/mg.txt) | Not stated |  |
-| [Malay](Malay/Malay.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/ms.txt) | Not stated | Only 74% of the list matches this source. |
+| [Malay](Malay/Malay.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/ms.txt), [Wiktionary](https://kaikki.org/dictionary/Malay/index.html) | Not stated (frekwencja); CC-BY-SA-4.0 (Wiktionary) | The first 873 words come from frekwencja; 74% of them match it. |
 | [Malayalam](Malayalam/Malayalam.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/ml.txt) | Not stated |  |
 | [Maltese](Maltese/Maltese.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/mt.txt) | Not stated |  |
 | [Maori](Maori/Maori.txt) | [frekwencja/most-common-words-multilingual](https://github.com/frekwencja/most-common-words-multilingual/blob/main/data/wordfrequency.info/mi.txt) | Not stated |  |
