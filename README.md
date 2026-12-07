@@ -48,7 +48,7 @@ This repository contains all the words from every language that exists in the un
 | English | English | 466,434 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/English/English.txt) |
 | Esperanto | Esperanto | 199,378 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Esperanto/Esperanto.txt) |
 | Estonian | eesti keel | 283,566 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Estonian/Estonian.txt) |
-| Filipino | Filipino | 185,293 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Filipino/Filipino.txt) |
+| Filipino | Filipino | 168,093 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Filipino/Filipino.txt) |
 | Finnish | suomen kieli | 91,672 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Finnish/Finnish.txt) |
 | French | Français | 336,528 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/French/French.txt) |
 | Frisian | Frysk | 299,356 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Frisian/Frisian.txt) |
@@ -74,12 +74,12 @@ This repository contains all the words from every language that exists in the un
 | Kabyle | Taqbaylit | 24,293 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kabyle/Kabyle.txt) |
 | Kannada | ಕನ್ನಡ | 6,388 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kannada/Kannada.txt) |
 | Kazakh | Қазақ тілі | 102,000 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kazakh/Kazakh.txt) |
-| Khmer | ភាសាខ្មែរ | 13,574 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Khmer/Khmer.txt) |
+| Khmer | ភាសាខ្មែរ | 13,546 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Khmer/Khmer.txt) |
 | Kinyarwanda | Ikinyarwanda | 3,051 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kinyarwanda/Kinyarwanda.txt) |
 | Korean | 한국어 | 366,462 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Korean/Korean.txt) |
 | Kurdish | Kurdî | 17,225 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kurdish/Kurdish.txt) |
 | Kyrgyz | Кыргыз тили | 112,834 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kyrgyz/Kyrgyz.txt) |
-| Lao | ລາວ | 31,839 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Lao/Lao.txt) |
+| Lao | ລາວ | 31,724 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Lao/Lao.txt) |
 | Latin | Lingua Latina | 3,683 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Latin/Latin.txt) |
 | Latvian | latviešu valoda | 309,935 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Latvian/Latvian.txt) |
 | Lithuanian | lietuvių kalba | 82,627 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Lithuanian/Lithuanian.txt) |
@@ -95,10 +95,10 @@ This repository contains all the words from every language that exists in the un
 | Myanmar | မြန်မာဘာသာ | 10,591 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Myanmar/Myanmar.txt) |
 | Nepali | नेपाली | 36,918 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Nepali/Nepali.txt) |
 | Norwegian | norsk | 186,964 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Norwegian/Norwegian.txt) |
-| Occitan | Occitan | 85,538 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Occitan/Occitan.txt) |
+| Occitan | Occitan | 85,537 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Occitan/Occitan.txt) |
 | Odia | ଓଡ଼ିଆ | 2,723 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Odia/Odia.txt) |
 | Pashto | پښتو | 2,606 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Pashto/Pashto.txt) |
-| Persian | فارسی | 340,486 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Persian/Persian.txt) |
+| Persian | فارسی | 340,485 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Persian/Persian.txt) |
 | Polish | polski | 4,075,605 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Polish/Polish.txt) |
 | Portuguese | Português | 1,108,873 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Portuguese/Portuguese.txt) |
 | Punjabi | ਪੰਜਾਬੀ | 39,145 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Punjabi/Punjabi.txt) |
@@ -124,7 +124,7 @@ This repository contains all the words from every language that exists in the un
 | Tatar | татарча | 2,991 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Tatar/Tatar.txt) |
 | Telugu | తెలుగు | 126,113 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Telugu/Telugu.txt) |
 | Thai | ภาษาไทย | 71,179 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Thai/Thai.txt) |
-| Turkish | Türkçe | 393,063 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Turkish/Turkish.txt) |
+| Turkish | Türkçe | 393,048 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Turkish/Turkish.txt) |
 | Turkmen | Türkmen dili | 44,435 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Turkmen/Turkmen.txt) |
 | Ukranian | українська мова | 126,065 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Ukranian/Ukranian.txt) |
 | Urdu | اُردُو | 154,781 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Urdu/Urdu.txt) |
