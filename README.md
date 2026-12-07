@@ -63,7 +63,7 @@ This repository contains all the words from every language that exists in the un
 | Hebrew | עברית | 385,399 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Hebrew/Hebrew.txt) |
 | Hindi | हिन्दी | 393,807 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Hindi/Hindi.txt) |
 | Hmong | lus Hmoob | 1,142 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Hmong/Hmong.txt) |
-| Hungarian | magyar | 17,702 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Hungarian/Hungarian.txt) |
+| Hungarian | magyar | 1,783,047 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Hungarian/Hungarian.txt) |
 | Icelandic | íslenska | 193,355 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Icelandic/Icelandic.txt) |
 | Igbo | Ásụ̀sụ̀ Ìgbò | 1,809 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Igbo/Igbo.txt) |
 | Indonesian | Bahasa Indonesia | 30,341 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Indonesian/Indonesian.txt) |
