@@ -29,6 +29,9 @@ SUSPICIOUS_PUNCTUATION = set('()[]{}<>/\\@#*_&;!?"|%')
 # A script used by less than this share of the letters counts as foreign.
 MINOR_SCRIPT_SHARE = 0.02
 CONTROL_CHARS = re.compile(r"[\x00-\x09\x0b\x0c\x0e-\x1f\x7f-\x9f]")  # line breaks are reported on their own
+# Characters that draw nothing on their own: format characters (zero-width joiner, soft hyphen)
+# and combining marks, which need a letter to sit on.
+INVISIBLE_CATEGORIES = ("Cf", "Mn", "Me")
 IN_GITHUB_ACTIONS = os.environ.get("GITHUB_ACTIONS") == "true"
 
 
@@ -104,6 +107,12 @@ def check_file(name):
         broken = entries_with(text, {"\ufffd"})
         report.errors.append(f"{len(broken)} entries contain the replacement character U+FFFD (�), "
                              f"left behind by a broken encoding conversion: {examples(broken)}")
+
+    invisible = {c for c in char_counts if unicodedata.category(c) in INVISIBLE_CATEGORIES}
+    blank = [entry for entry in entries_with(text, invisible) if all(c in invisible for c in entry)]
+    if blank:
+        report.errors.append(f"{len(blank)} entries have no visible character, only zero-width or combining ones: "
+                             + examples(blank, show=lambda entry: '"%s"' % " ".join(f"U+{ord(c):04X}" for c in entry)))
 
     empty = [i for i, entry in enumerate(entries) if not entry.strip()]
     if empty:
