@@ -29,14 +29,14 @@ This repository contains all the words from every language that exists in the un
 | Afrikaans | Afrikaans | 101,287 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Afrikaans/Afrikaans.txt) |
 | Amharic | አማርኛ | 2,809 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Amharic/Amharic.txt) |
 | Arabic | اللغة العربية | 5,691,498 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Arabic/Arabic.txt) |
-| Armenian | Հայերէն | 761,194 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Armenian/Armenian.txt) |
+| Armenian | Հայերէն | 761,168 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Armenian/Armenian.txt) |
 | Azerbaijani | Azərbaycan dili | 38,468 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Azerbaijani/Azerbaijani.txt) |
 | Basque | Euskara | 3,539 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Basque/Basque.txt) |
 | Belarusian | Беларуская мова | 3,661 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Belarusian/Belarusian.txt) |
 | Bengali | বাংলা | 436,382 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Bengali/Bengali.txt) |
 | Bosnian | bosanski | 3,816 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Bosnian/Bosnian.txt) |
 | Bulgarian | български | 2,724 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Bulgarian/Bulgarian.txt) |
-| Catalan | català | 197,227 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Catalan/Catalan.txt) |
+| Catalan | català | 197,131 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Catalan/Catalan.txt) |
 | Cebuano | Binisaya | 3,285 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Cebuano/Cebuano.txt) |
 | Chichewa | Chicheŵa | 2,402 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Chichewa/Chichewa.txt) |
 | Chinese | 中文 | 406,003 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Chinese/Chinese.txt) |
@@ -52,7 +52,7 @@ This repository contains all the words from every language that exists in the un
 | Finnish | suomen kieli | 91,672 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Finnish/Finnish.txt) |
 | French | Français | 336,528 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/French/French.txt) |
 | Frisian | Frysk | 299,356 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Frisian/Frisian.txt) |
-| Galician | galego | 190,164 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Galician/Galician.txt) |
+| Galician | galego | 190,047 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Galician/Galician.txt) |
 | Georgian | ქართული | 193,193 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Georgian/Georgian.txt) |
 | German | Deutsch | 1,707,903 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/German/German.txt) |
 | Greek | ελληνικά | 35,279 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Greek/Greek.txt) |
