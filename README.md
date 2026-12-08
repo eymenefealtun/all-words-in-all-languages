@@ -42,9 +42,9 @@ This repository contains all the words from every language that exists in the un
 | Chinese | 中文 | 463,965 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Chinese/Chinese.txt) |
 | Corsican | corsu | 6,956 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Corsican/Corsican.txt) |
 | Croatian | hrvatski | 241,720 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Croatian/Croatian.txt) |
-| Czech | čeština | 533,707 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Czech/Czech.txt) |
+| Czech | čeština | 783,325 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Czech/Czech.txt) |
 | Danish | dansk | 1,842,989 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Danish/Danish.txt) |
-| Dutch | Nederlands | 165,158 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Dutch/Dutch.txt) |
+| Dutch | Nederlands | 308,973 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Dutch/Dutch.txt) |
 | English | English | 1,069,534 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/English/English.txt) |
 | Esperanto | Esperanto | 199,378 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Esperanto/Esperanto.txt) |
 | Estonian | eesti keel | 283,566 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Estonian/Estonian.txt) |
