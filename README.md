@@ -45,7 +45,7 @@ This repository contains all the words from every language that exists in the un
 | Czech | čeština | 533,707 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Czech/Czech.txt) |
 | Danish | dansk | 1,842,989 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Danish/Danish.txt) |
 | Dutch | Nederlands | 165,158 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Dutch/Dutch.txt) |
-| English | English | 466,434 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/English/English.txt) |
+| English | English | 1,069,534 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/English/English.txt) |
 | Esperanto | Esperanto | 199,378 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Esperanto/Esperanto.txt) |
 | Estonian | eesti keel | 283,566 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Estonian/Estonian.txt) |
 | Filipino | Filipino | 237,976 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Filipino/Filipino.txt) |
@@ -54,7 +54,7 @@ This repository contains all the words from every language that exists in the un
 | Frisian | Frysk | 299,356 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Frisian/Frisian.txt) |
 | Galician | galego | 190,047 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Galician/Galician.txt) |
 | Georgian | ქართული | 620,420 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Georgian/Georgian.txt) |
-| German | Deutsch | 1,707,903 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/German/German.txt) |
+| German | Deutsch | 1,892,105 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/German/German.txt) |
 | Greek | ελληνικά | 869,939 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Greek/Greek.txt) |
 | Gujarati | ગુજરાતી | 169,439 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Gujarati/Gujarati.txt) |
 | Haitian Creole | Kreyòl ayisyen | 4,140 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Haitian%20Creole/Haitian%20Creole.txt) |
