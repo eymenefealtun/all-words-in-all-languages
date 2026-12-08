@@ -82,7 +82,7 @@ This repository contains all the words from every language that exists in the un
 | Lao | ລາວ | 31,724 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Lao/Lao.txt) |
 | Latin | Lingua Latina | 1,043,705 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Latin/Latin.txt) |
 | Latvian | latviešu valoda | 309,935 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Latvian/Latvian.txt) |
-| Lithuanian | lietuvių kalba | 82,627 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Lithuanian/Lithuanian.txt) |
+| Lithuanian | lietuvių kalba | 270,205 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Lithuanian/Lithuanian.txt) |
 | Luxembourgish | Lëtzebuergesch | 95,382 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Luxembourgish/Luxembourgish.txt) |
 | Macedonian | македонски | 67,556 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Macedonian/Macedonian.txt) |
 | Malagasy | malagasy | 5,640 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Malagasy/Malagasy.txt) |
@@ -94,8 +94,8 @@ This repository contains all the words from every language that exists in the un
 | Mongolian | монгол | 581,365 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Mongolian/Mongolian.txt) |
 | Myanmar | မြန်မာဘာသာ | 10,591 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Myanmar/Myanmar.txt) |
 | Nepali | नेपाली | 36,918 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Nepali/Nepali.txt) |
-| Norwegian | norsk | 186,964 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Norwegian/Norwegian.txt) |
-| Occitan | Occitan | 85,537 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Occitan/Occitan.txt) |
+| Norwegian | norsk | 868,452 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Norwegian/Norwegian.txt) |
+| Occitan | Occitan | 122,055 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Occitan/Occitan.txt) |
 | Odia | ଓଡ଼ିଆ | 4,290 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Odia/Odia.txt) |
 | Pashto | پښتو | 7,347 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Pashto/Pashto.txt) |
 | Persian | فارسی | 340,485 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Persian/Persian.txt) |
