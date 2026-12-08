@@ -43,7 +43,7 @@ This repository contains all the words from every language that exists in the un
 | Corsican | corsu | 6,956 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Corsican/Corsican.txt) |
 | Croatian | hrvatski | 241,720 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Croatian/Croatian.txt) |
 | Czech | čeština | 533,707 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Czech/Czech.txt) |
-| Danish | dansk | 1,799,506 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Danish/Danish.txt) |
+| Danish | dansk | 1,842,989 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Danish/Danish.txt) |
 | Dutch | Nederlands | 165,158 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Dutch/Dutch.txt) |
 | English | English | 466,434 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/English/English.txt) |
 | Esperanto | Esperanto | 199,378 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Esperanto/Esperanto.txt) |
@@ -118,7 +118,7 @@ This repository contains all the words from every language that exists in the un
 | Spanish | Español | 636,598 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Spanish/Spanish.txt) |
 | Sundanese | Basa Sunda | 5,267 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Sundanese/Sundanese.txt) |
 | Swahili | Kiswahili | 122,943 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Swahili/Swahili.txt) |
-| Swedish | svenska | 403,791 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Swedish/Swedish.txt) |
+| Swedish | svenska | 612,314 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Swedish/Swedish.txt) |
 | Tajik | забо́ни тоҷикӣ́ | 11,848 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Tajik/Tajik.txt) |
 | Tamil | தமிழ் | 83,288 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Tamil/Tamil.txt) |
 | Tatar | татарча | 17,975 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Tatar/Tatar.txt) |
