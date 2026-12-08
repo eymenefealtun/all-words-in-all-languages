@@ -4,7 +4,8 @@ New words go after the existing ones, in the order of the source, so the
 existing order is kept (some lists are sorted by how often words are used).
 Words already in the list are left out, and so are entries that are not single
 words: entries with digits, spaces or punctuation other than a hyphen or an
-apostrophe inside the word. An invisible zero-width joiner or non-joiner is
+apostrophe inside the word, or the Catalan middle dot between two l's
+(col·lecció). An invisible zero-width joiner or non-joiner is
 kept only right after a virama, where it chooses how a consonant cluster is
 drawn (Sinhala ක්‍ර). Words with letters from a script the list does not
 use are left out too (a Cyrillic list gets no Latin words); --script overrides
@@ -54,6 +55,8 @@ from wordlist import ROOT, load_languages, read_words, use_utf8_output, word_fil
 EXAMPLE_COUNT = 5
 # Hyphens and apostrophes may join the parts of a word (alfa-čestica, Ankara'da) but not start or end one.
 JOINERS = "-'’"
+# The Catalan middle dot (punt volat) is written only between two l's: col·lecció, il·lusió.
+MIDDLE_DOT = "·"
 # A zero-width joiner or non-joiner right after a virama chooses how a consonant cluster is drawn
 # (Sinhala ක්‍ර, Devanagari द्‌भ); anywhere else it is a stray invisible character.
 ZERO_WIDTH = "\u200c\u200d"  # zero-width non-joiner, zero-width joiner
@@ -214,7 +217,9 @@ def main_scripts(words):
 def problem(word, excludes, scripts):
     if not word:
         return "empty entries"
-    if any(not (unicodedata.category(c)[0] in "LM" or c in JOINERS + ZERO_WIDTH) for c in word):
+    if any(not (unicodedata.category(c)[0] in "LM" or c in JOINERS + ZERO_WIDTH
+                or (c == MIDDLE_DOT and 0 < i < len(word) - 1 and word[i - 1] in "lL" and word[i + 1] in "lL"))
+           for i, c in enumerate(word)):
         return "entries with characters other than letters, hyphens and apostrophes"
     if any(c in ZERO_WIDTH and not (0 < i < len(word) - 1 and unicodedata.combining(word[i - 1]) == VIRAMA)
            for i, c in enumerate(word)):
