@@ -49,7 +49,7 @@ This repository contains all the words from every language that exists in the un
 | Esperanto | Esperanto | 199,378 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Esperanto/Esperanto.txt) |
 | Estonian | eesti keel | 283,566 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Estonian/Estonian.txt) |
 | Filipino | Filipino | 237,976 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Filipino/Filipino.txt) |
-| Finnish | suomen kieli | 91,672 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Finnish/Finnish.txt) |
+| Finnish | suomen kieli | 4,497,148 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Finnish/Finnish.txt) |
 | French | Français | 486,509 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/French/French.txt) |
 | Frisian | Frysk | 299,356 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Frisian/Frisian.txt) |
 | Galician | galego | 190,047 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Galician/Galician.txt) |
@@ -103,7 +103,7 @@ This repository contains all the words from every language that exists in the un
 | Portuguese | Português | 1,108,873 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Portuguese/Portuguese.txt) |
 | Punjabi | ਪੰਜਾਬੀ | 39,145 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Punjabi/Punjabi.txt) |
 | Romanian | limba română | 735,369 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Romanian/Romanian.txt) |
-| Russian | Русский язык | 167,917 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Russian/Russian.txt) |
+| Russian | Русский язык | 1,007,929 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Russian/Russian.txt) |
 | Samoan | Gagana fa‘a Sāmoa | 2,279 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Samoan/Samoan.txt) |
 | Sanskrit | संस्कृत | 237,157 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Sanskrit/Sanskrit.txt) |
 | Scots Gaelic | Gàidhlig | 166,276 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Scots%20Gaelic/Scots%20Gaelic.txt) |
