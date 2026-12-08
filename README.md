@@ -39,7 +39,7 @@ This repository contains all the words from every language that exists in the un
 | Catalan | català | 197,131 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Catalan/Catalan.txt) |
 | Cebuano | Binisaya | 14,057 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Cebuano/Cebuano.txt) |
 | Chichewa | Chicheŵa | 3,667 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Chichewa/Chichewa.txt) |
-| Chinese | 中文 | 406,003 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Chinese/Chinese.txt) |
+| Chinese | 中文 | 463,965 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Chinese/Chinese.txt) |
 | Corsican | corsu | 6,956 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Corsican/Corsican.txt) |
 | Croatian | hrvatski | 241,720 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Croatian/Croatian.txt) |
 | Czech | čeština | 533,707 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Czech/Czech.txt) |
@@ -48,7 +48,7 @@ This repository contains all the words from every language that exists in the un
 | English | English | 466,434 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/English/English.txt) |
 | Esperanto | Esperanto | 199,378 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Esperanto/Esperanto.txt) |
 | Estonian | eesti keel | 283,566 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Estonian/Estonian.txt) |
-| Filipino | Filipino | 168,093 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Filipino/Filipino.txt) |
+| Filipino | Filipino | 237,976 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Filipino/Filipino.txt) |
 | Finnish | suomen kieli | 91,672 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Finnish/Finnish.txt) |
 | French | Français | 336,528 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/French/French.txt) |
 | Frisian | Frysk | 299,356 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Frisian/Frisian.txt) |
@@ -76,7 +76,7 @@ This repository contains all the words from every language that exists in the un
 | Kazakh | Қазақ тілі | 102,000 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kazakh/Kazakh.txt) |
 | Khmer | ភាសាខ្មែរ | 13,546 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Khmer/Khmer.txt) |
 | Kinyarwanda | Ikinyarwanda | 3,431 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kinyarwanda/Kinyarwanda.txt) |
-| Korean | 한국어 | 366,462 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Korean/Korean.txt) |
+| Korean | 한국어 | 702,462 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Korean/Korean.txt) |
 | Kurdish | Kurdî | 17,225 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kurdish/Kurdish.txt) |
 | Kyrgyz | Кыргыз тили | 112,834 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kyrgyz/Kyrgyz.txt) |
 | Lao | ລາວ | 31,724 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Lao/Lao.txt) |
