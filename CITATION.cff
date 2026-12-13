@@ -9,6 +9,8 @@ authors:
 repository-code: "https://github.com/eymenefealtun/all-words-in-all-languages"
 url: "https://github.com/eymenefealtun/all-words-in-all-languages"
 license: CC-BY-4.0
+version: "3.0.0"
+date-released: 2026-12-13
 keywords:
   - word list
   - dictionary

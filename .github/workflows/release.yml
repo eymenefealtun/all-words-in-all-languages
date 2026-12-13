@@ -1,0 +1,35 @@
+name: Attach release downloads
+
+# When a release is published, build the one-word-per-line zip from the release tag
+# and attach it to the release.
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  lines-zip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.release.tag_name }}
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Build the one-word-per-line zip
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+        run: python scripts/build_release.py "${TAG#v}"
+
+      - name: Attach it to the release
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$TAG" dist/*.zip --clobber --repo "$GITHUB_REPOSITORY"

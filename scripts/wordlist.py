@@ -7,8 +7,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 LANGUAGES_FILE = ROOT / "languages.json"
 
-# Top-level folders that are not languages.
-NON_LANGUAGE_DIRS = {"scripts", "how_to_use"}
+# Top-level folders that are not languages (dist/ holds the release zip that build_release.py makes).
+NON_LANGUAGE_DIRS = {"scripts", "how_to_use", "dist"}
 
 
 def use_utf8_output():
