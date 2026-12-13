@@ -8,6 +8,7 @@ authors:
     family-names: "Altun"
 repository-code: "https://github.com/eymenefealtun/all-words-in-all-languages"
 url: "https://github.com/eymenefealtun/all-words-in-all-languages"
+doi: "10.5281/zenodo.25166183"
 license: CC-BY-4.0
 version: "3.0.0"
 date-released: 2026-12-13
