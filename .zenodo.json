@@ -1,0 +1,19 @@
+{
+  "upload_type": "dataset",
+  "title": "all-words-in-all-languages",
+  "description": "Word lists for more than 100 languages, one comma-separated file per language.",
+  "creators": [
+    {
+      "name": "Altun, Eymen Efe"
+    }
+  ],
+  "keywords": [
+    "word list",
+    "dictionary",
+    "multilingual",
+    "dataset",
+    "natural language processing"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open"
+}
