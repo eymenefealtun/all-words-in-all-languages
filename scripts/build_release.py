@@ -36,11 +36,11 @@ LICENSE         CC BY 4.0, for the compilation; each list also keeps the license
 def main():
     use_utf8_output()
     parser = argparse.ArgumentParser(description="Build the one-word-per-line release zip.")
-    parser.add_argument("version", help="release version without the v, e.g. 3.0.0")
+    parser.add_argument("version", help="release version without the v, e.g. 3.0.0 or 3.1.0-rc.1")
     parser.add_argument("--out", type=Path, default=ROOT / "dist", help="output folder (default: dist/)")
     args = parser.parse_args()
-    if not re.fullmatch(r"\d+\.\d+\.\d+", args.version):
-        sys.exit(f"error: the version must look like 3.0.0, found: {args.version}")
+    if not re.fullmatch(r"\d+\.\d+\.\d+(-[0-9A-Za-z.-]+)?", args.version):
+        sys.exit(f"error: the version must look like 3.0.0 or 3.1.0-rc.1, found: {args.version}")
 
     top = f"all-words-v{args.version}"
     args.out.mkdir(parents=True, exist_ok=True)
