@@ -13,6 +13,7 @@ Usage:
 
 import argparse
 import collections
+import json
 import os
 import re
 import subprocess
@@ -233,6 +234,33 @@ def check_structure(names):
     return problems
 
 
+# The language codes every languages.json entry carries; "sources" and "license" are copied
+# from NOTICE.md by build_readme.py, which checks them.
+CODE_FIELDS = {
+    "iso639_1": (re.compile(r"[a-z]{2}"), "the two-letter ISO 639-1 code (\"tr\"), or null if the language has none"),
+    "iso639_3": (re.compile(r"[a-z]{3}"), "the three-letter ISO 639-3 code (\"tur\")"),
+    "script": (re.compile(r"[A-Z][a-z]{3}"), "the four-letter ISO 15924 code of the script the list is written in (\"Latn\")"),
+}
+
+
+def check_codes(languages):
+    problems = []
+    for lang in languages:
+        for field, (pattern, meaning) in CODE_FIELDS.items():
+            value = lang.get(field, ...)
+            if not (field == "iso639_1" and value is None
+                    or isinstance(value, str) and pattern.fullmatch(value)):
+                problems.append(f'{lang["name"]}: "{field}" must be {meaning}, found: '
+                                f'{"nothing" if value is ... else json.dumps(value, ensure_ascii=False)}')
+    for field in ("iso639_1", "iso639_3"):
+        codes = collections.Counter(lang.get(field) for lang in languages if isinstance(lang.get(field), str))
+        for code, count in codes.items():
+            if count > 1:
+                users = ", ".join(lang["name"] for lang in languages if lang.get(field) == code)
+                problems.append(f'"{field}" {code} is used by {count} languages: {users}')
+    return problems
+
+
 def changed_languages(ref, names):
     """Languages whose folder changed since ref, or None when that cannot be told."""
     if not ref.strip("0"):  # GitHub sends an all-zero ref for a newly pushed branch
@@ -264,10 +292,11 @@ def main():
                         help="only check word lists changed between this git ref and HEAD")
     args = parser.parse_args()
 
-    names = [lang["name"] for lang in load_languages()]
+    languages = load_languages()
+    names = [lang["name"] for lang in languages]
     failed = False
 
-    for problem in check_structure(names):
+    for problem in check_structure(names) + check_codes(languages):
         print(f"error: {problem}")
         annotate("error", "languages.json", problem)
         failed = True
