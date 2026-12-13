@@ -13,13 +13,13 @@ Thanks for helping. You can add a new language, add words to an existing list fr
 
 1. [Fork](https://github.com/eymenefealtun/all-words-in-all-languages/fork) the repository.
 2. Create a folder named after the language in English, and inside it a file with the same name: `YourLanguage/YourLanguage.txt` (for example `Kabyle/Kabyle.txt`). Follow the [format rules](#format-rules).
-3. Add the language to [`languages.json`](languages.json) with its English name (the same as the folder name) and its native name:
+3. Add the language to [`languages.json`](languages.json) with its English name (the same as the folder name), its native name, its [ISO 639](https://iso639-3.sil.org/code_tables/639/data) codes and the [ISO 15924](https://www.unicode.org/iso15924/iso15924-codes.html) code of the script your list is written in:
 
     ```json
-    {"name": "YourLanguage", "native": "Native name of your language"},
+    {"name": "YourLanguage", "native": "Native name of your language", "iso639_1": "xx", "iso639_3": "xxx", "script": "Latn"},
     ```
 
-    Separate entries with commas, but do not put a comma after the last one.
+    Use `null` (without quotes) for `iso639_1` if the language has no two-letter code. Separate entries with commas, but do not put a comma after the last one. Do not write the `sources` and `license` fields yourself: `build_readme.py` copies them from NOTICE.md (step 4).
 4. Add a row for the language to the table in [NOTICE.md](NOTICE.md) with the source link and its license.
 5. [Check your changes](#check-your-changes) and open a pull request.
 
@@ -27,7 +27,7 @@ Thanks for helping. You can add a new language, add words to an existing list fr
 
 1. Add the new words **at the end** of the list. Do not reorder the existing words; some lists are sorted by how often words are used.
 2. Leave out words that are already in the list.
-3. Add the new source to the language's row in [NOTICE.md](NOTICE.md).
+3. Add the new source to the language's row in [NOTICE.md](NOTICE.md). `build_readme.py` copies it into `languages.json`.
 4. [Check your changes](#check-your-changes) and open a pull request.
 
 ## Fix a list
@@ -55,6 +55,6 @@ python scripts/build_readme.py
 Put the name in quotes if it contains a space: `python scripts/validate.py "Haitian Creole"`.
 
 - `validate.py` reports **errors**, which must be fixed (line breaks, empty or invisible entries, hidden characters inside words, duplicates, files in the wrong place), and **warnings**, which are worth a look but fine if your language really writes words that way (digits, symbols, spaces, another alphabet).
-- `build_readme.py` updates the **Available Languages** table in `README.md`: it sorts the languages, counts the words and updates the language count. Do not edit the table by hand.
+- `build_readme.py` updates the **Available Languages** table in `README.md`: it sorts the languages, counts the words and updates the language count. Do not edit the table by hand. It also copies the sources and licenses from the table in `NOTICE.md` into the `sources` and `license` fields of `languages.json`.
 
 The same checks run automatically on every pull request.
