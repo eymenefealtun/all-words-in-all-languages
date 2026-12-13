@@ -16,6 +16,8 @@
         <img src="https://img.shields.io/github/forks/eymenefealtun/all-words-in-all-languages?style=plastic" alt="Forks" /></a>
         <a href="https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/LICENSE">
         <img src="https://img.shields.io/github/license/eymenefealtun/all-words-in-all-languages?style=plastic" alt="License" /></a>
+        <a href="https://doi.org/10.5281/zenodo.25166183">
+        <img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25166183-blue?style=plastic" alt="DOI" /></a>
 </p>
 
 This repository contains all the words from every language that exists in the universe. Each word is separated by commas, allowing effortless integration into your project as a string array using basic comma-based splitting. If you're seeking an example of how to use it within a project, the [Typing Speed application](https://github.com/eymenefealtun/TarotTyping) utilizes these resources. Also for [C#](https://www.nuget.org/packages/LexiExtract) and [Python](https://pypi.org/project/WordsPy/) these are libraries that you can use.
@@ -152,7 +154,7 @@ This repository contains all the words from every language that exists in the un
 The source and license of every word list are listed in [NOTICE.md](NOTICE.md).
 
 ## Citation
-If you use these word lists in a project or a paper, please credit this repository. On GitHub, **Cite this repository** in the sidebar gives a ready-made citation (APA or BibTeX) from [CITATION.cff](CITATION.cff).
+If you use these word lists in a project or a paper, please credit this repository. On GitHub, **Cite this repository** in the sidebar gives a ready-made citation (APA or BibTeX) from [CITATION.cff](CITATION.cff). Each release is archived on Zenodo; the DOI [10.5281/zenodo.25166183](https://doi.org/10.5281/zenodo.25166183) always points to the latest version.
 
 ## License
 - **Word lists:** each list keeps the license of its source, see [NOTICE.md](NOTICE.md). The compilation and the changes made in this repository are licensed under [CC BY 4.0](LICENSE).
