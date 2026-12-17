@@ -42,8 +42,13 @@ jobs:
           TAG: ${{ github.event.release.tag_name || inputs.tag }}
         run: python scripts/build_release.py "${TAG#v}"
 
+      # A hand-run leaves the release's existing zip alone (a rebuilt zip would
+      # differ byte for byte) and only adds the single-language files.
       - name: Attach them to the release
         env:
           TAG: ${{ github.event.release.tag_name || inputs.tag }}
           GH_TOKEN: ${{ github.token }}
-        run: gh release upload "$TAG" dist/*.zip dist/lines/*.txt --clobber --repo "$GITHUB_REPOSITORY"
+        run: |
+          files=(dist/lines/*.txt)
+          if [ "$GITHUB_EVENT_NAME" = "release" ]; then files+=(dist/*.zip); fi
+          gh release upload "$TAG" "${files[@]}" --clobber --repo "$GITHUB_REPOSITORY"
