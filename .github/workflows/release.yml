@@ -1,11 +1,17 @@
 name: Attach release downloads
 
-# When a release is published, build the one-word-per-line zip from the release tag
-# and attach it to the release.
+# When a release is published, build the one-word-per-line zip and one file per
+# language (<Language>-lines.txt) from the release tag and attach them to the release.
+# It can also be run by hand for an existing release (Actions > Run workflow).
 
 on:
   release:
     types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to build and attach the downloads to, e.g. v3.0.0"
+        required: true
 
 permissions:
   contents: write
@@ -13,23 +19,31 @@ permissions:
 jobs:
   lines-zip:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: refs/tags/${{ github.event.release.tag_name }}
+          ref: refs/tags/${{ github.event.release.tag_name || inputs.tag }}
+
+      # A hand-run on an older tag keeps that tag's word lists but uses this
+      # workflow's build script, which also writes the single-language files.
+      - name: Use the current build script
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          git fetch --depth 1 origin "$GITHUB_SHA"
+          git checkout "$GITHUB_SHA" -- scripts/build_release.py
 
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
-      - name: Build the one-word-per-line zip
+      - name: Build the one-word-per-line zip and single-language files
         env:
-          TAG: ${{ github.event.release.tag_name }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
         run: python scripts/build_release.py "${TAG#v}"
 
-      - name: Attach it to the release
+      - name: Attach them to the release
         env:
-          TAG: ${{ github.event.release.tag_name }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
           GH_TOKEN: ${{ github.token }}
-        run: gh release upload "$TAG" dist/*.zip --clobber --repo "$GITHUB_REPOSITORY"
+        run: gh release upload "$TAG" dist/*.zip dist/lines/*.txt --clobber --repo "$GITHUB_REPOSITORY"
