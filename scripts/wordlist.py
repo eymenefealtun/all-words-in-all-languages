@@ -10,6 +10,10 @@ LANGUAGES_FILE = ROOT / "languages.json"
 # Top-level folders that are not languages (dist/ holds the release zip that build_release.py makes).
 NON_LANGUAGE_DIRS = {"scripts", "how_to_use", "dist"}
 
+# Misspelled folder names and the right ones. Other projects download the lists by their path,
+# so the old folder stays as an exact copy; validate.py checks that the two do not drift apart.
+OLD_NAMES = {"Ukranian": "Ukrainian"}
+
 
 def use_utf8_output():
     # Windows consoles default to a legacy code page and cannot print most scripts.
