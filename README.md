@@ -144,7 +144,7 @@ To browse the lists, find words by letter, length or pattern, or get random word
 | Zulu | isiZulu | 358,224 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Zulu/Zulu.txt) |
 <!-- languages:end -->
 
-The Ukrainian list used to be in a folder misspelled `Ukranian`. It is now in [`Ukrainian/Ukrainian.txt`](Ukrainian/Ukrainian.txt). The old path, `Ukranian/Ukranian.txt`, stays as an identical copy, so projects that use it keep working.
+The Ukrainian list used to be in a folder misspelled `Ukranian`. It is now in [`Ukrainian/Ukrainian.txt`](Ukrainian/Ukrainian.txt). The old path, `Ukranian/Ukranian.txt`, stays as an identical copy for now, so projects that use it keep working. It will be removed in a future major version, not before January 2028. Please switch to the new path.
 
 ## Created By: [@eymenefealtun](https://github.com/eymenefealtun)
 * Linkedin: [@eymenefealtun](https://www.linkedin.com/in/eymen-efe-altun-a1681821b)
