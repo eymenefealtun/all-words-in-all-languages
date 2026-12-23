@@ -6,7 +6,8 @@ languages.json and a short README.txt. The same lists are also written one file 
 language as lines/<Language>-lines.txt (spaces in the name become underscores), so
 a single language can be downloaded from the release without the whole zip, and the
 link .../releases/latest/download/<Language>-lines.txt always points at the newest
-release. The repository lists themselves stay comma-separated.
+release. A language whose folder was renamed also gets a file under its old name, so
+that links to it keep working. The repository lists themselves stay comma-separated.
 
 Usage:
     python scripts/build_release.py 3.0.0              # writes dist/all-words-v3.0.0-lines.zip and dist/lines/
@@ -19,7 +20,7 @@ import sys
 import zipfile
 from pathlib import Path
 
-from wordlist import LANGUAGES_FILE, ROOT, load_languages, read_words, use_utf8_output
+from wordlist import LANGUAGES_FILE, OLD_NAMES, ROOT, load_languages, read_words, use_utf8_output
 
 README_TEXT = """all-words-in-all-languages v{version}
 https://github.com/eymenefealtun/all-words-in-all-languages
@@ -51,22 +52,24 @@ def main():
     lines_dir = args.out / "lines"
     lines_dir.mkdir(exist_ok=True)
     languages = load_languages()
-    total = 0
+    total = singles = 0
     with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
         for lang in languages:
             words = read_words(lang["name"])
             total += len(words)
             text = "\n".join(words) + "\n"
             zf.writestr(f"{top}/{lang['name']}.txt", text)
-            single = lines_dir / f"{lang['name'].replace(' ', '_')}-lines.txt"
-            single.write_bytes(text.encode("utf-8"))
+            for name in [lang["name"], *(old for old, new in OLD_NAMES.items() if new == lang["name"])]:
+                single = lines_dir / f"{name.replace(' ', '_')}-lines.txt"
+                single.write_bytes(text.encode("utf-8"))
+                singles += 1
             print(f"{lang['name']}: {len(words):,} words", flush=True)
         for name in ("LICENSE", "NOTICE.md"):
             zf.write(ROOT / name, f"{top}/{name}")
         zf.write(LANGUAGES_FILE, f"{top}/languages.json")
         zf.writestr(f"{top}/README.txt", README_TEXT.format(version=args.version, count=len(languages), words=total))
     print(f"\nWrote {path} ({path.stat().st_size / 1e6:.0f} MB, {len(languages)} languages, {total:,} words)")
-    print(f"and {len(languages)} single-language files in {lines_dir}.")
+    print(f"and {singles} single-language files in {lines_dir}.")
     return 0
 
 

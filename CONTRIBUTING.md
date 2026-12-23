@@ -7,7 +7,7 @@ Thanks for helping. You can add a new language, add words to an existing list fr
 - **Every word needs a source.** Use a source you can link to and that allows redistribution, such as public domain, CC0, MIT, BSD, Apache-2.0, CC BY, CC BY-SA, GPL, LGPL or MPL. Lists from sources that publish no license cannot be accepted.
 - **Record the source** and its license in [NOTICE.md](NOTICE.md).
 - **Licensing of your changes.** By contributing, you agree that your changes are published under this repository's licenses: [CC BY 4.0](LICENSE) for word lists and `languages.json`, and [MIT](scripts/LICENSE) for code. Word lists also keep the license of their source.
-- **Do not rename folders or files.** Other projects download the lists by their path, so a rename breaks them.
+- **Do not rename folders or files.** Other projects download the lists by their path, so a rename breaks them. For the same reason `Ukranian/`, the old, misspelled name of `Ukrainian/`, stays as an exact copy: make changes in `Ukrainian/Ukrainian.txt`, then copy it over `Ukranian/Ukranian.txt`.
 
 ## Add a new language
 

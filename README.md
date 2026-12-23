@@ -132,7 +132,7 @@ To browse the lists, find words by letter, length or pattern, or get random word
 | Thai | ภาษาไทย | 86,161 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Thai/Thai.txt) |
 | Turkish | Türkçe | 2,540,103 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Turkish/Turkish.txt) |
 | Turkmen | Türkmen dili | 59,693 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Turkmen/Turkmen.txt) |
-| Ukranian | українська мова | 443,235 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Ukranian/Ukranian.txt) |
+| Ukrainian | українська мова | 443,235 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Ukrainian/Ukrainian.txt) |
 | Urdu | اُردُو | 157,047 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Urdu/Urdu.txt) |
 | Uyghur | ئۇيغۇرچە | 163,414 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Uyghur/Uyghur.txt) |
 | Uzbek | O'zbek tili | 148,839 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Uzbek/Uzbek.txt) |
@@ -143,6 +143,8 @@ To browse the lists, find words by letter, length or pattern, or get random word
 | Yoruba | Èdè Yorùbá | 5,283 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Yoruba/Yoruba.txt) |
 | Zulu | isiZulu | 358,224 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Zulu/Zulu.txt) |
 <!-- languages:end -->
+
+The Ukrainian list used to be in a folder misspelled `Ukranian`. It is now in [`Ukrainian/Ukrainian.txt`](Ukrainian/Ukrainian.txt). The old path, `Ukranian/Ukranian.txt`, stays as an identical copy, so projects that use it keep working.
 
 ## Created By: [@eymenefealtun](https://github.com/eymenefealtun)
 * Linkedin: [@eymenefealtun](https://www.linkedin.com/in/eymen-efe-altun-a1681821b)

@@ -13,6 +13,7 @@ Usage:
 
 import argparse
 import collections
+import filecmp
 import json
 import os
 import re
@@ -21,7 +22,7 @@ import sys
 import unicodedata
 from pathlib import Path
 
-from wordlist import NON_LANGUAGE_DIRS, ROOT, load_languages, use_utf8_output, word_file
+from wordlist import NON_LANGUAGE_DIRS, OLD_NAMES, ROOT, load_languages, use_utf8_output, word_file
 
 EXAMPLE_COUNT = 5
 # Apostrophes, hyphens, periods and colons are left out on purpose:
@@ -218,19 +219,27 @@ def check_structure(names):
             problems.append(f"{name} is listed in languages.json but {name}/{name}.txt does not exist")
     for folder in ROOT.iterdir():
         if folder.is_dir() and not folder.name.startswith(".") \
-                and folder.name not in NON_LANGUAGE_DIRS and folder.name not in names:
+                and folder.name not in {*names, *OLD_NAMES, *NON_LANGUAGE_DIRS}:
             problems.append(f"the folder {folder.name}/ is not listed in languages.json")
     for path in ROOT.glob("*.txt"):
         problems.append(f"{path.name} is in the top folder; a word list belongs in "
                         f"{path.stem}/{path.stem}.txt, in a folder named after the language")
-    for name in dict.fromkeys(names):
+    for name in dict.fromkeys([*names, *OLD_NAMES]):
         folder = ROOT / name
+        # An old folder also holds a note that points to the new one.
+        allowed = [f"{name}.txt", "README.md"] if name in OLD_NAMES else [f"{name}.txt"]
         if folder.is_dir():
             for path in folder.iterdir():
                 # Hidden files are system clutter such as .DS_Store, not part of a contribution.
-                if path.name != f"{name}.txt" and not path.name.startswith("."):
+                if path.name not in allowed and not path.name.startswith("."):
                     problems.append(f"{name}/{path.name} should not be there; "
-                                    f"the {name}/ folder holds only {name}.txt")
+                                    f"the {name}/ folder holds only {' and '.join(allowed)}")
+    for old, new in OLD_NAMES.items():
+        copy, original = word_file(old), word_file(new)
+        if not (copy.is_file() and original.is_file() and filecmp.cmp(copy, original, shallow=False)):
+            problems.append(f"{old}/{old}.txt must be an exact copy of {new}/{new}.txt, because other projects still "
+                            f"download it by the old name; make changes in {new}/{new}.txt, then copy it over "
+                            f"{old}/{old}.txt")
     return problems
 
 

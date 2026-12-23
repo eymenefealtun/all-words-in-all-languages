@@ -26,12 +26,13 @@ jobs:
           ref: refs/tags/${{ github.event.release.tag_name || inputs.tag }}
 
       # A hand-run on an older tag keeps that tag's word lists but uses this
-      # workflow's build script, which also writes the single-language files.
+      # workflow's build script (with the helpers it imports from wordlist.py),
+      # which also writes the single-language files.
       - name: Use the current build script
         if: github.event_name == 'workflow_dispatch'
         run: |
           git fetch --depth 1 origin "$GITHUB_SHA"
-          git checkout "$GITHUB_SHA" -- scripts/build_release.py
+          git checkout "$GITHUB_SHA" -- scripts/build_release.py scripts/wordlist.py
 
       - uses: actions/setup-python@v7
         with:
