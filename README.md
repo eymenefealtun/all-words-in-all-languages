@@ -151,7 +151,6 @@ The Ukrainian list used to be in a folder misspelled `Ukranian`. It is now in [`
 * Fiverr: [eymenefealtun](https://www.fiverr.com/eymenefealtun?public_mode=true)
 * Youtube: [eymenefealtunn](https://www.youtube.com/@eymenefealtunn/videos)
 * Medium: [eymenefealtun](https://medium.com/@eymenefealtun18) 
-* Buy me a coffee: [eymenefealtun](https://www.buymeacoffee.com/altuneymenefe) 
 
 ## How to contribute?
 * Check [how to contribute](CONTRIBUTING.md)
