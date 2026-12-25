@@ -30,118 +30,118 @@ To browse the lists, find words by letter, length or pattern, or get random word
 <!-- languages:start -->
 ## Available Languages (110)
 
-| 🌐 Language Name | Language Native Name | Number of Words | Word File |
-| --- | --- | --: | --- |
-| Afrikaans | Afrikaans | 107,882 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Afrikaans/Afrikaans.txt) |
-| Amharic | አማርኛ | 7,983 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Amharic/Amharic.txt) |
-| Arabic | اللغة العربية | 5,691,498 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Arabic/Arabic.txt) |
-| Armenian | Հայերէն | 761,168 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Armenian/Armenian.txt) |
-| Azerbaijani | Azərbaycan dili | 680,043 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Azerbaijani/Azerbaijani.txt) |
-| Basque | Euskara | 215,031 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Basque/Basque.txt) |
-| Belarusian | Беларуская мова | 416,260 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Belarusian/Belarusian.txt) |
-| Bengali | বাংলা | 479,331 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Bengali/Bengali.txt) |
-| Bosnian | bosanski | 31,649 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Bosnian/Bosnian.txt) |
-| Bulgarian | български | 249,217 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Bulgarian/Bulgarian.txt) |
-| Catalan | català | 368,356 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Catalan/Catalan.txt) |
-| Cebuano | Binisaya | 14,057 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Cebuano/Cebuano.txt) |
-| Chichewa | Chicheŵa | 3,667 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Chichewa/Chichewa.txt) |
-| Chinese | 中文 | 463,965 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Chinese/Chinese.txt) |
-| Corsican | corsu | 6,956 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Corsican/Corsican.txt) |
-| Croatian | hrvatski | 241,720 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Croatian/Croatian.txt) |
-| Czech | čeština | 783,325 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Czech/Czech.txt) |
-| Danish | dansk | 1,842,989 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Danish/Danish.txt) |
-| Dutch | Nederlands | 308,973 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Dutch/Dutch.txt) |
-| English | English | 1,069,534 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/English/English.txt) |
-| Esperanto | Esperanto | 199,378 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Esperanto/Esperanto.txt) |
-| Estonian | eesti keel | 456,538 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Estonian/Estonian.txt) |
-| Filipino | Filipino | 237,976 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Filipino/Filipino.txt) |
-| Finnish | suomen kieli | 4,497,148 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Finnish/Finnish.txt) |
-| French | Français | 486,509 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/French/French.txt) |
-| Frisian | Frysk | 300,234 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Frisian/Frisian.txt) |
-| Galician | galego | 190,047 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Galician/Galician.txt) |
-| Georgian | ქართული | 620,420 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Georgian/Georgian.txt) |
-| German | Deutsch | 1,892,105 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/German/German.txt) |
-| Greek | ελληνικά | 869,939 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Greek/Greek.txt) |
-| Gujarati | ગુજરાતી | 176,693 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Gujarati/Gujarati.txt) |
-| Haitian Creole | Kreyòl ayisyen | 4,140 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Haitian%20Creole/Haitian%20Creole.txt) |
-| Hausa | Harshen Hausa | 3,285 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Hausa/Hausa.txt) |
-| Hawaiian | ʻŌlelo Hawaiʻi | 3,107 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Hawaiian/Hawaiian.txt) |
-| Hebrew | עברית | 392,261 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Hebrew/Hebrew.txt) |
-| Hindi | हिन्दी | 432,930 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Hindi/Hindi.txt) |
-| Hmong | lus Hmoob | 1,142 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Hmong/Hmong.txt) |
-| Hungarian | magyar | 1,783,047 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Hungarian/Hungarian.txt) |
-| Icelandic | íslenska | 332,236 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Icelandic/Icelandic.txt) |
-| Igbo | Ásụ̀sụ̀ Ìgbò | 1,809 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Igbo/Igbo.txt) |
-| Indonesian | Bahasa Indonesia | 71,444 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Indonesian/Indonesian.txt) |
-| Irish | Gaeilge | 219,061 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Irish/Irish.txt) |
-| Italian | italiano | 814,365 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Italian/Italian.txt) |
-| Japanese | 日本語 | 502,732 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Japanese/Japanese.txt) |
-| Javanese | Basa Jawa | 4,158 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Javanese/Javanese.txt) |
-| Kabyle | Taqbaylit | 24,293 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kabyle/Kabyle.txt) |
-| Kannada | ಕನ್ನಡ | 17,576 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kannada/Kannada.txt) |
-| Kazakh | Қазақ тілі | 102,000 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kazakh/Kazakh.txt) |
-| Khmer | ភាសាខ្មែរ | 13,546 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Khmer/Khmer.txt) |
-| Kinyarwanda | Ikinyarwanda | 3,431 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kinyarwanda/Kinyarwanda.txt) |
-| Korean | 한국어 | 702,462 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Korean/Korean.txt) |
-| Kurdish | Kurdî | 17,225 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kurdish/Kurdish.txt) |
-| Kyrgyz | Кыргыз тили | 112,834 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kyrgyz/Kyrgyz.txt) |
-| Lao | ລາວ | 32,605 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Lao/Lao.txt) |
-| Latin | Lingua Latina | 1,043,705 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Latin/Latin.txt) |
-| Latvian | latviešu valoda | 473,072 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Latvian/Latvian.txt) |
-| Lithuanian | lietuvių kalba | 270,205 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Lithuanian/Lithuanian.txt) |
-| Luxembourgish | Lëtzebuergesch | 106,037 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Luxembourgish/Luxembourgish.txt) |
-| Macedonian | македонски | 708,678 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Macedonian/Macedonian.txt) |
-| Malagasy | malagasy | 5,640 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Malagasy/Malagasy.txt) |
-| Malay | Bahasa Melayu | 14,805 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Malay/Malay.txt) |
-| Malayalam | മലയാളം | 20,594 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Malayalam/Malayalam.txt) |
-| Maltese | Malti | 91,560 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Maltese/Maltese.txt) |
-| Maori | Māori | 3,676 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Maori/Maori.txt) |
-| Marathi | मराठी | 96,609 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Marathi/Marathi.txt) |
-| Mongolian | монгол | 597,847 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Mongolian/Mongolian.txt) |
-| Myanmar | မြန်မာဘာသာ | 10,591 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Myanmar/Myanmar.txt) |
-| Nepali | नेपाली | 88,259 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Nepali/Nepali.txt) |
-| Norwegian | norsk | 868,452 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Norwegian/Norwegian.txt) |
-| Occitan | Occitan | 122,055 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Occitan/Occitan.txt) |
-| Odia | ଓଡ଼ିଆ | 4,290 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Odia/Odia.txt) |
-| Pashto | پښتو | 7,347 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Pashto/Pashto.txt) |
-| Persian | فارسی | 392,763 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Persian/Persian.txt) |
-| Polish | polski | 4,075,605 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Polish/Polish.txt) |
-| Portuguese | Português | 1,235,383 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Portuguese/Portuguese.txt) |
-| Punjabi | ਪੰਜਾਬੀ | 39,145 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Punjabi/Punjabi.txt) |
-| Romanian | limba română | 735,369 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Romanian/Romanian.txt) |
-| Russian | Русский язык | 1,007,929 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Russian/Russian.txt) |
-| Samoan | Gagana fa‘a Sāmoa | 2,279 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Samoan/Samoan.txt) |
-| Sanskrit | संस्कृत | 424,993 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Sanskrit/Sanskrit.txt) |
-| Scots Gaelic | Gàidhlig | 176,049 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Scots%20Gaelic/Scots%20Gaelic.txt) |
-| Serbian | српски | 492,687 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Serbian/Serbian.txt) |
-| Sesotho | seSotho | 2,467 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Sesotho/Sesotho.txt) |
-| Shona | chiShona | 3,583 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Shona/Shona.txt) |
-| Sindhi | سنڌي | 3,460 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Sindhi/Sindhi.txt) |
-| Sinhala | සිංහල | 32,374 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Sinhala/Sinhala.txt) |
-| Slovak | slovenčina | 1,838,839 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Slovak/Slovak.txt) |
-| Slovenian | slovenščina | 1,908,059 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Slovenian/Slovenian.txt) |
-| Somali | Af-Soomaali | 4,760 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Somali/Somali.txt) |
-| Spanish | Español | 817,020 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Spanish/Spanish.txt) |
-| Sundanese | Basa Sunda | 5,267 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Sundanese/Sundanese.txt) |
-| Swahili | Kiswahili | 122,943 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Swahili/Swahili.txt) |
-| Swedish | svenska | 612,314 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Swedish/Swedish.txt) |
-| Tajik | забо́ни тоҷикӣ́ | 11,848 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Tajik/Tajik.txt) |
-| Tamil | தமிழ் | 333,215 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Tamil/Tamil.txt) |
-| Tatar | татарча | 17,975 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Tatar/Tatar.txt) |
-| Telugu | తెలుగు | 140,285 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Telugu/Telugu.txt) |
-| Thai | ภาษาไทย | 86,161 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Thai/Thai.txt) |
-| Turkish | Türkçe | 2,540,103 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Turkish/Turkish.txt) |
-| Turkmen | Türkmen dili | 59,693 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Turkmen/Turkmen.txt) |
-| Ukrainian | українська мова | 443,235 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Ukrainian/Ukrainian.txt) |
-| Urdu | اُردُو | 157,047 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Urdu/Urdu.txt) |
-| Uyghur | ئۇيغۇرچە | 163,414 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Uyghur/Uyghur.txt) |
-| Uzbek | O'zbek tili | 148,839 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Uzbek/Uzbek.txt) |
-| Vietnamese | Tiếng Việt | 7,483 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Vietnamese/Vietnamese.txt) |
-| Welsh | Cymraeg | 148,619 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Welsh/Welsh.txt) |
-| Xhosa | isiXhosa | 15,390 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Xhosa/Xhosa.txt) |
-| Yiddish | ייִדיש | 21,530 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Yiddish/Yiddish.txt) |
-| Yoruba | Èdè Yorùbá | 5,283 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Yoruba/Yoruba.txt) |
-| Zulu | isiZulu | 358,224 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Zulu/Zulu.txt) |
+| 🌐 Language Name | Language Native Name | Number of Words | Word File | Website |
+| --- | --- | --: | --- | --- |
+| Afrikaans | Afrikaans | 107,882 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Afrikaans/Afrikaans.txt) | [Browse](https://allwordsinalllanguages.com/af/) |
+| Amharic | አማርኛ | 7,983 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Amharic/Amharic.txt) | [Browse](https://allwordsinalllanguages.com/am/) |
+| Arabic | اللغة العربية | 5,691,498 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Arabic/Arabic.txt) | [Browse](https://allwordsinalllanguages.com/ar/) |
+| Armenian | Հայերէն | 761,168 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Armenian/Armenian.txt) | [Browse](https://allwordsinalllanguages.com/hy/) |
+| Azerbaijani | Azərbaycan dili | 680,043 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Azerbaijani/Azerbaijani.txt) | [Browse](https://allwordsinalllanguages.com/az/) |
+| Basque | Euskara | 215,031 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Basque/Basque.txt) | [Browse](https://allwordsinalllanguages.com/eu/) |
+| Belarusian | Беларуская мова | 416,260 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Belarusian/Belarusian.txt) | [Browse](https://allwordsinalllanguages.com/be/) |
+| Bengali | বাংলা | 479,331 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Bengali/Bengali.txt) | [Browse](https://allwordsinalllanguages.com/bn/) |
+| Bosnian | bosanski | 31,649 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Bosnian/Bosnian.txt) | [Browse](https://allwordsinalllanguages.com/bs/) |
+| Bulgarian | български | 249,217 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Bulgarian/Bulgarian.txt) | [Browse](https://allwordsinalllanguages.com/bg/) |
+| Catalan | català | 368,356 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Catalan/Catalan.txt) | [Browse](https://allwordsinalllanguages.com/ca/) |
+| Cebuano | Binisaya | 14,057 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Cebuano/Cebuano.txt) | [Browse](https://allwordsinalllanguages.com/ceb/) |
+| Chichewa | Chicheŵa | 3,667 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Chichewa/Chichewa.txt) | [Browse](https://allwordsinalllanguages.com/ny/) |
+| Chinese | 中文 | 463,965 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Chinese/Chinese.txt) | [Browse](https://allwordsinalllanguages.com/zh/) |
+| Corsican | corsu | 6,956 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Corsican/Corsican.txt) | [Browse](https://allwordsinalllanguages.com/co/) |
+| Croatian | hrvatski | 241,720 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Croatian/Croatian.txt) | [Browse](https://allwordsinalllanguages.com/hr/) |
+| Czech | čeština | 783,325 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Czech/Czech.txt) | [Browse](https://allwordsinalllanguages.com/cs/) |
+| Danish | dansk | 1,842,989 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Danish/Danish.txt) | [Browse](https://allwordsinalllanguages.com/da/) |
+| Dutch | Nederlands | 308,973 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Dutch/Dutch.txt) | [Browse](https://allwordsinalllanguages.com/nl/) |
+| English | English | 1,069,534 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/English/English.txt) | [Browse](https://allwordsinalllanguages.com/en/) |
+| Esperanto | Esperanto | 199,378 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Esperanto/Esperanto.txt) | [Browse](https://allwordsinalllanguages.com/eo/) |
+| Estonian | eesti keel | 456,538 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Estonian/Estonian.txt) | [Browse](https://allwordsinalllanguages.com/et/) |
+| Filipino | Filipino | 237,976 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Filipino/Filipino.txt) | [Browse](https://allwordsinalllanguages.com/fil/) |
+| Finnish | suomen kieli | 4,497,148 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Finnish/Finnish.txt) | [Browse](https://allwordsinalllanguages.com/fi/) |
+| French | Français | 486,509 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/French/French.txt) | [Browse](https://allwordsinalllanguages.com/fr/) |
+| Frisian | Frysk | 300,234 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Frisian/Frisian.txt) | [Browse](https://allwordsinalllanguages.com/fy/) |
+| Galician | galego | 190,047 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Galician/Galician.txt) | [Browse](https://allwordsinalllanguages.com/gl/) |
+| Georgian | ქართული | 620,420 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Georgian/Georgian.txt) | [Browse](https://allwordsinalllanguages.com/ka/) |
+| German | Deutsch | 1,892,105 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/German/German.txt) | [Browse](https://allwordsinalllanguages.com/de/) |
+| Greek | ελληνικά | 869,939 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Greek/Greek.txt) | [Browse](https://allwordsinalllanguages.com/el/) |
+| Gujarati | ગુજરાતી | 176,693 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Gujarati/Gujarati.txt) | [Browse](https://allwordsinalllanguages.com/gu/) |
+| Haitian Creole | Kreyòl ayisyen | 4,140 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Haitian%20Creole/Haitian%20Creole.txt) | [Browse](https://allwordsinalllanguages.com/ht/) |
+| Hausa | Harshen Hausa | 3,285 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Hausa/Hausa.txt) | [Browse](https://allwordsinalllanguages.com/ha/) |
+| Hawaiian | ʻŌlelo Hawaiʻi | 3,107 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Hawaiian/Hawaiian.txt) | [Browse](https://allwordsinalllanguages.com/haw/) |
+| Hebrew | עברית | 392,261 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Hebrew/Hebrew.txt) | [Browse](https://allwordsinalllanguages.com/he/) |
+| Hindi | हिन्दी | 432,930 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Hindi/Hindi.txt) | [Browse](https://allwordsinalllanguages.com/hi/) |
+| Hmong | lus Hmoob | 1,142 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Hmong/Hmong.txt) | [Browse](https://allwordsinalllanguages.com/hmn/) |
+| Hungarian | magyar | 1,783,047 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Hungarian/Hungarian.txt) | [Browse](https://allwordsinalllanguages.com/hu/) |
+| Icelandic | íslenska | 332,236 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Icelandic/Icelandic.txt) | [Browse](https://allwordsinalllanguages.com/is/) |
+| Igbo | Ásụ̀sụ̀ Ìgbò | 1,809 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Igbo/Igbo.txt) | [Browse](https://allwordsinalllanguages.com/ig/) |
+| Indonesian | Bahasa Indonesia | 71,444 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Indonesian/Indonesian.txt) | [Browse](https://allwordsinalllanguages.com/id/) |
+| Irish | Gaeilge | 219,061 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Irish/Irish.txt) | [Browse](https://allwordsinalllanguages.com/ga/) |
+| Italian | italiano | 814,365 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Italian/Italian.txt) | [Browse](https://allwordsinalllanguages.com/it/) |
+| Japanese | 日本語 | 502,732 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Japanese/Japanese.txt) | [Browse](https://allwordsinalllanguages.com/ja/) |
+| Javanese | Basa Jawa | 4,158 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Javanese/Javanese.txt) | [Browse](https://allwordsinalllanguages.com/jv/) |
+| Kabyle | Taqbaylit | 24,293 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kabyle/Kabyle.txt) | [Browse](https://allwordsinalllanguages.com/kab/) |
+| Kannada | ಕನ್ನಡ | 17,576 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kannada/Kannada.txt) | [Browse](https://allwordsinalllanguages.com/kn/) |
+| Kazakh | Қазақ тілі | 102,000 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kazakh/Kazakh.txt) | [Browse](https://allwordsinalllanguages.com/kk/) |
+| Khmer | ភាសាខ្មែរ | 13,546 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Khmer/Khmer.txt) | [Browse](https://allwordsinalllanguages.com/km/) |
+| Kinyarwanda | Ikinyarwanda | 3,431 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kinyarwanda/Kinyarwanda.txt) | [Browse](https://allwordsinalllanguages.com/rw/) |
+| Korean | 한국어 | 702,462 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Korean/Korean.txt) | [Browse](https://allwordsinalllanguages.com/ko/) |
+| Kurdish | Kurdî | 17,225 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kurdish/Kurdish.txt) | [Browse](https://allwordsinalllanguages.com/ku/) |
+| Kyrgyz | Кыргыз тили | 112,834 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Kyrgyz/Kyrgyz.txt) | [Browse](https://allwordsinalllanguages.com/ky/) |
+| Lao | ລາວ | 32,605 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Lao/Lao.txt) | [Browse](https://allwordsinalllanguages.com/lo/) |
+| Latin | Lingua Latina | 1,043,705 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Latin/Latin.txt) | [Browse](https://allwordsinalllanguages.com/la/) |
+| Latvian | latviešu valoda | 473,072 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Latvian/Latvian.txt) | [Browse](https://allwordsinalllanguages.com/lv/) |
+| Lithuanian | lietuvių kalba | 270,205 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Lithuanian/Lithuanian.txt) | [Browse](https://allwordsinalllanguages.com/lt/) |
+| Luxembourgish | Lëtzebuergesch | 106,037 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Luxembourgish/Luxembourgish.txt) | [Browse](https://allwordsinalllanguages.com/lb/) |
+| Macedonian | македонски | 708,678 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Macedonian/Macedonian.txt) | [Browse](https://allwordsinalllanguages.com/mk/) |
+| Malagasy | malagasy | 5,640 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Malagasy/Malagasy.txt) | [Browse](https://allwordsinalllanguages.com/mg/) |
+| Malay | Bahasa Melayu | 14,805 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Malay/Malay.txt) | [Browse](https://allwordsinalllanguages.com/ms/) |
+| Malayalam | മലയാളം | 20,594 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Malayalam/Malayalam.txt) | [Browse](https://allwordsinalllanguages.com/ml/) |
+| Maltese | Malti | 91,560 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Maltese/Maltese.txt) | [Browse](https://allwordsinalllanguages.com/mt/) |
+| Maori | Māori | 3,676 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Maori/Maori.txt) | [Browse](https://allwordsinalllanguages.com/mi/) |
+| Marathi | मराठी | 96,609 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Marathi/Marathi.txt) | [Browse](https://allwordsinalllanguages.com/mr/) |
+| Mongolian | монгол | 597,847 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Mongolian/Mongolian.txt) | [Browse](https://allwordsinalllanguages.com/mn/) |
+| Myanmar | မြန်မာဘာသာ | 10,591 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Myanmar/Myanmar.txt) | [Browse](https://allwordsinalllanguages.com/my/) |
+| Nepali | नेपाली | 88,259 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Nepali/Nepali.txt) | [Browse](https://allwordsinalllanguages.com/ne/) |
+| Norwegian | norsk | 868,452 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Norwegian/Norwegian.txt) | [Browse](https://allwordsinalllanguages.com/no/) |
+| Occitan | Occitan | 122,055 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Occitan/Occitan.txt) | [Browse](https://allwordsinalllanguages.com/oc/) |
+| Odia | ଓଡ଼ିଆ | 4,290 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Odia/Odia.txt) | [Browse](https://allwordsinalllanguages.com/or/) |
+| Pashto | پښتو | 7,347 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Pashto/Pashto.txt) | [Browse](https://allwordsinalllanguages.com/ps/) |
+| Persian | فارسی | 392,763 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Persian/Persian.txt) | [Browse](https://allwordsinalllanguages.com/fa/) |
+| Polish | polski | 4,075,605 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Polish/Polish.txt) | [Browse](https://allwordsinalllanguages.com/pl/) |
+| Portuguese | Português | 1,235,383 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Portuguese/Portuguese.txt) | [Browse](https://allwordsinalllanguages.com/pt/) |
+| Punjabi | ਪੰਜਾਬੀ | 39,145 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Punjabi/Punjabi.txt) | [Browse](https://allwordsinalllanguages.com/pa/) |
+| Romanian | limba română | 735,369 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Romanian/Romanian.txt) | [Browse](https://allwordsinalllanguages.com/ro/) |
+| Russian | Русский язык | 1,007,929 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Russian/Russian.txt) | [Browse](https://allwordsinalllanguages.com/ru/) |
+| Samoan | Gagana fa‘a Sāmoa | 2,279 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Samoan/Samoan.txt) | [Browse](https://allwordsinalllanguages.com/sm/) |
+| Sanskrit | संस्कृत | 424,993 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Sanskrit/Sanskrit.txt) | [Browse](https://allwordsinalllanguages.com/sa/) |
+| Scots Gaelic | Gàidhlig | 176,049 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Scots%20Gaelic/Scots%20Gaelic.txt) | [Browse](https://allwordsinalllanguages.com/gd/) |
+| Serbian | српски | 492,687 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Serbian/Serbian.txt) | [Browse](https://allwordsinalllanguages.com/sr/) |
+| Sesotho | seSotho | 2,467 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Sesotho/Sesotho.txt) | [Browse](https://allwordsinalllanguages.com/st/) |
+| Shona | chiShona | 3,583 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Shona/Shona.txt) | [Browse](https://allwordsinalllanguages.com/sn/) |
+| Sindhi | سنڌي | 3,460 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Sindhi/Sindhi.txt) | [Browse](https://allwordsinalllanguages.com/sd/) |
+| Sinhala | සිංහල | 32,374 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Sinhala/Sinhala.txt) | [Browse](https://allwordsinalllanguages.com/si/) |
+| Slovak | slovenčina | 1,838,839 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Slovak/Slovak.txt) | [Browse](https://allwordsinalllanguages.com/sk/) |
+| Slovenian | slovenščina | 1,908,059 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Slovenian/Slovenian.txt) | [Browse](https://allwordsinalllanguages.com/sl/) |
+| Somali | Af-Soomaali | 4,760 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Somali/Somali.txt) | [Browse](https://allwordsinalllanguages.com/so/) |
+| Spanish | Español | 817,020 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Spanish/Spanish.txt) | [Browse](https://allwordsinalllanguages.com/es/) |
+| Sundanese | Basa Sunda | 5,267 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Sundanese/Sundanese.txt) | [Browse](https://allwordsinalllanguages.com/su/) |
+| Swahili | Kiswahili | 122,943 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Swahili/Swahili.txt) | [Browse](https://allwordsinalllanguages.com/sw/) |
+| Swedish | svenska | 612,314 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Swedish/Swedish.txt) | [Browse](https://allwordsinalllanguages.com/sv/) |
+| Tajik | забо́ни тоҷикӣ́ | 11,848 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Tajik/Tajik.txt) | [Browse](https://allwordsinalllanguages.com/tg/) |
+| Tamil | தமிழ் | 333,215 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Tamil/Tamil.txt) | [Browse](https://allwordsinalllanguages.com/ta/) |
+| Tatar | татарча | 17,975 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Tatar/Tatar.txt) | [Browse](https://allwordsinalllanguages.com/tt/) |
+| Telugu | తెలుగు | 140,285 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Telugu/Telugu.txt) | [Browse](https://allwordsinalllanguages.com/te/) |
+| Thai | ภาษาไทย | 86,161 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Thai/Thai.txt) | [Browse](https://allwordsinalllanguages.com/th/) |
+| Turkish | Türkçe | 2,540,103 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Turkish/Turkish.txt) | [Browse](https://allwordsinalllanguages.com/tr/) |
+| Turkmen | Türkmen dili | 59,693 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Turkmen/Turkmen.txt) | [Browse](https://allwordsinalllanguages.com/tk/) |
+| Ukrainian | українська мова | 443,235 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Ukrainian/Ukrainian.txt) | [Browse](https://allwordsinalllanguages.com/uk/) |
+| Urdu | اُردُو | 157,047 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Urdu/Urdu.txt) | [Browse](https://allwordsinalllanguages.com/ur/) |
+| Uyghur | ئۇيغۇرچە | 163,414 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Uyghur/Uyghur.txt) | [Browse](https://allwordsinalllanguages.com/ug/) |
+| Uzbek | O'zbek tili | 148,839 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Uzbek/Uzbek.txt) | [Browse](https://allwordsinalllanguages.com/uz/) |
+| Vietnamese | Tiếng Việt | 7,483 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Vietnamese/Vietnamese.txt) | [Browse](https://allwordsinalllanguages.com/vi/) |
+| Welsh | Cymraeg | 148,619 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Welsh/Welsh.txt) | [Browse](https://allwordsinalllanguages.com/cy/) |
+| Xhosa | isiXhosa | 15,390 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Xhosa/Xhosa.txt) | [Browse](https://allwordsinalllanguages.com/xh/) |
+| Yiddish | ייִדיש | 21,530 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Yiddish/Yiddish.txt) | [Browse](https://allwordsinalllanguages.com/yi/) |
+| Yoruba | Èdè Yorùbá | 5,283 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Yoruba/Yoruba.txt) | [Browse](https://allwordsinalllanguages.com/yo/) |
+| Zulu | isiZulu | 358,224 | [Words](https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Zulu/Zulu.txt) | [Browse](https://allwordsinalllanguages.com/zu/) |
 <!-- languages:end -->
 
 The Ukrainian list used to be in a folder misspelled `Ukranian`. It is now in [`Ukrainian/Ukrainian.txt`](Ukrainian/Ukrainian.txt). The old path, `Ukranian/Ukranian.txt`, stays as an identical copy for now, so projects that use it keep working. It will be removed in a future major version, not before January 2028. Please switch to the new path.
