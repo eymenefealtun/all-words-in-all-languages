@@ -27,6 +27,8 @@ LINK = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
 START_MARKER = "<!-- languages:start -->"
 END_MARKER = "<!-- languages:end -->"
 FILE_URL = "https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/{0}/{0}.txt"
+# The website names the page of a language after its ISO 639 code. The page of a new language exists once the site is updated.
+SITE_URL = "https://allwordsinalllanguages.com/{}/"
 
 
 def cell(text):
@@ -38,15 +40,17 @@ def languages_section():
     lines = [
         f"## Available Languages ({len(languages)})",
         "",
-        "| 🌐 Language Name | Language Native Name | Number of Words | Word File |",
-        "| --- | --- | --: | --- |",
+        "| 🌐 Language Name | Language Native Name | Number of Words | Word File | Website |",
+        "| --- | --- | --: | --- | --- |",
     ]
     for lang in languages:
         name = lang["name"]
         if not word_file(name).is_file():
             sys.exit(f"error: {name} is listed in languages.json but {name}/{name}.txt does not exist")
         count = len(set(read_words(name)))
-        lines.append(f"| {cell(name)} | {cell(lang['native'])} | {count:,} | [Words]({FILE_URL.format(quote(name))}) |")
+        code = lang["iso639_1"] or lang["iso639_3"]
+        lines.append(f"| {cell(name)} | {cell(lang['native'])} | {count:,} "
+                     f"| [Words]({FILE_URL.format(quote(name))}) | [Browse]({SITE_URL.format(code)}) |")
     return lines
 
 
